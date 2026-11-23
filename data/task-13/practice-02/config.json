@@ -1,0 +1,299 @@
+{
+  "id": "13-02",
+  "task": 13,
+  "title": "Границы сети",
+  "condition": "Выведи адрес сети, широковещательный адрес и общее количество адресов. Переменные задаёт тренажёр. Учебная отработка приёма линии № 13 по материалам ФИПИ; проверочные наборы учебные.",
+  "inputMode": "fixed",
+  "explanations": [
+    {
+      "line": 1,
+      "text": "Подключи инструмент стандартной библиотеки."
+    },
+    {
+      "line": 2,
+      "text": "Выполни шаг алгоритма: network = ip_network(address, strict=False)"
+    },
+    {
+      "line": 3,
+      "text": "Выведи требуемый результат."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "g1",
+      "start": 0,
+      "end": 32,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "Подключи инструмент стандартной библиотеки.",
+        "from ipaddress import ip_network"
+      ]
+    },
+    {
+      "id": "g2",
+      "start": 5,
+      "end": 14,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "from … import ip_network",
+        "ipaddress"
+      ]
+    },
+    {
+      "id": "g3",
+      "start": 22,
+      "end": 32,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "from ipaddress import …",
+        "ip_network"
+      ]
+    },
+    {
+      "id": "g4",
+      "start": 33,
+      "end": 76,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "Выполни шаг алгоритма: network = ip_network(address, strict=False)",
+        "network = ip_network(address, strict=False)"
+      ]
+    },
+    {
+      "id": "g5",
+      "start": 33,
+      "end": 40,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "… = ip_network(address, strict=False)",
+        "network"
+      ]
+    },
+    {
+      "id": "g6",
+      "start": 43,
+      "end": 53,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "network = …(address, strict=False)",
+        "ip_network"
+      ]
+    },
+    {
+      "id": "g7",
+      "start": 54,
+      "end": 61,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "network = ip_network(…, strict=False)",
+        "address"
+      ]
+    },
+    {
+      "id": "g8",
+      "start": 63,
+      "end": 69,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "network = ip_network(address, …=False)",
+        "strict"
+      ]
+    },
+    {
+      "id": "g9",
+      "start": 70,
+      "end": 75,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "network = ip_network(address, strict=…)",
+        "False"
+      ]
+    },
+    {
+      "id": "g10",
+      "start": 77,
+      "end": 157,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "Выведи требуемый результат.",
+        "print(network.network_address, network.broadcast_address, network.num_addresses)"
+      ]
+    },
+    {
+      "id": "g11",
+      "start": 77,
+      "end": 82,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "…(network.network_address, network.broadcast_address, network.num_addresses)",
+        "print"
+      ]
+    },
+    {
+      "id": "g12",
+      "start": 83,
+      "end": 90,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "print(….network_address, network.broadcast_address, network.num_addresses)",
+        "network"
+      ]
+    },
+    {
+      "id": "g13",
+      "start": 91,
+      "end": 106,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "print(network.…, network.broadcast_address, network.num_addresses)",
+        "network_address"
+      ]
+    },
+    {
+      "id": "g14",
+      "start": 108,
+      "end": 115,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "print(….network_address, network.broadcast_address, network.num_addresses)",
+        "network"
+      ]
+    },
+    {
+      "id": "g15",
+      "start": 116,
+      "end": 133,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "print(network.network_address, network.…, network.num_addresses)",
+        "broadcast_address"
+      ]
+    },
+    {
+      "id": "g16",
+      "start": 135,
+      "end": 142,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "print(….network_address, network.broadcast_address, network.num_addresses)",
+        "network"
+      ]
+    },
+    {
+      "id": "g17",
+      "start": 143,
+      "end": 156,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+        "print(network.network_address, network.broadcast_address, network.…)",
+        "num_addresses"
+      ]
+    }
+  ],
+  "fullCodeHints": [
+    "Выведи адрес сети, широковещательный адрес и общее количество адресов.",
+    "Выполни шаг алгоритма: network = ip_network(address, strict=False)",
+    "from ipaddress import ip_network\nnetwork = ip_network(address, strict=False)\nprint(network.network_address, network.broadcast_address, network.num_addresses)\n"
+  ],
+  "tests": [
+    {
+      "id": "t1",
+      "variables": {
+        "address": "192.168.12.67/26"
+      },
+      "expected": "192.168.12.64 192.168.12.127 64"
+    },
+    {
+      "id": "t2",
+      "variables": {
+        "address": "10.3.42.9/20"
+      },
+      "expected": "10.3.32.0 10.3.47.255 4096"
+    }
+  ]
+}

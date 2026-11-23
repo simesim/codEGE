@@ -190,6 +190,7 @@ async function init() {
         $('#level-label').textContent = `${level}%`;
         $('#template-title').textContent = config.title;
         $('#template-condition').textContent = config.condition;
+        document.querySelector('#original-task').href = 'fipi/variant.pdf#page=' + (Number(config.task) + 1);
         $('#edit-mode').textContent = locked ? 'Редактируются только пропуски' : 'Свободный редактор';
         $('#gap-count').textContent = level === 100 ? 'Написание с нуля' : `Пропусков: ${seed.gaps.length}`;
         $('#side-title').textContent = level === 100 ? 'Напиши с нуля' : 'Восстанови код';

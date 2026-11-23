@@ -1,0 +1,508 @@
+{
+  "id": "08-03",
+  "task": 8,
+  "title": "Числа с ограничениями",
+  "condition": "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены. Переменные задаёт тренажёр. Учебная отработка приёма линии № 8 по материалам ФИПИ; проверочные наборы учебные.",
+  "inputMode": "fixed",
+  "explanations": [
+    {
+      "line": 1,
+      "text": "Подключи инструмент стандартной библиотеки."
+    },
+    {
+      "line": 2,
+      "text": "Выполни шаг алгоритма: count = 0"
+    },
+    {
+      "line": 3,
+      "text": "Перебери допустимые значения."
+    },
+    {
+      "line": 4,
+      "text": "Проверь условие отбора."
+    },
+    {
+      "line": 5,
+      "text": "Выполни шаг алгоритма: count += 1"
+    },
+    {
+      "line": 6,
+      "text": "Выведи требуемый результат."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "g1",
+      "start": 0,
+      "end": 43,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "Подключи инструмент стандартной библиотеки.",
+        "from itertools import product, permutations"
+      ]
+    },
+    {
+      "id": "g2",
+      "start": 5,
+      "end": 14,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "from … import product, permutations",
+        "itertools"
+      ]
+    },
+    {
+      "id": "g3",
+      "start": 22,
+      "end": 29,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "from itertools import …, permutations",
+        "product"
+      ]
+    },
+    {
+      "id": "g4",
+      "start": 31,
+      "end": 43,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "from itertools import product, …",
+        "permutations"
+      ]
+    },
+    {
+      "id": "g5",
+      "start": 44,
+      "end": 53,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "Выполни шаг алгоритма: count = 0",
+        "count = 0"
+      ]
+    },
+    {
+      "id": "g6",
+      "start": 44,
+      "end": 49,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "… = 0",
+        "count"
+      ]
+    },
+    {
+      "id": "g7",
+      "start": 52,
+      "end": 53,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "count = …",
+        "0"
+      ]
+    },
+    {
+      "id": "g8",
+      "start": 54,
+      "end": 115,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "Перебери допустимые значения.",
+        "for index, word in enumerate(product(alphabet, repeat=n), 1):"
+      ]
+    },
+    {
+      "id": "g9",
+      "start": 58,
+      "end": 63,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "for …, word in enumerate(product(alphabet, repeat=n), 1):",
+        "index"
+      ]
+    },
+    {
+      "id": "g10",
+      "start": 65,
+      "end": 69,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "for index, … in enumerate(product(alphabet, repeat=n), 1):",
+        "word"
+      ]
+    },
+    {
+      "id": "g11",
+      "start": 73,
+      "end": 82,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "for index, word in …(product(alphabet, repeat=n), 1):",
+        "enumerate"
+      ]
+    },
+    {
+      "id": "g12",
+      "start": 83,
+      "end": 90,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "for index, word in enumerate(…(alphabet, repeat=n), 1):",
+        "product"
+      ]
+    },
+    {
+      "id": "g13",
+      "start": 91,
+      "end": 99,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "for index, word in enumerate(product(…, repeat=n), 1):",
+        "alphabet"
+      ]
+    },
+    {
+      "id": "g14",
+      "start": 101,
+      "end": 107,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "for index, word in enumerate(product(alphabet, …=n), 1):",
+        "repeat"
+      ]
+    },
+    {
+      "id": "g15",
+      "start": 108,
+      "end": 109,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "for i…dex, word in enumerate(product(alphabet, repeat=n), 1):",
+        "n"
+      ]
+    },
+    {
+      "id": "g16",
+      "start": 112,
+      "end": 113,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "for index, word in enumerate(product(alphabet, repeat=n), …):",
+        "1"
+      ]
+    },
+    {
+      "id": "g17",
+      "start": 120,
+      "end": 162,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "Проверь условие отбора.",
+        "if word[0] != '0' and len(set(word)) == n:"
+      ]
+    },
+    {
+      "id": "g18",
+      "start": 123,
+      "end": 127,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "if …[0] != '0' and len(set(word)) == n:",
+        "word"
+      ]
+    },
+    {
+      "id": "g19",
+      "start": 128,
+      "end": 129,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "if word[…] != '0' and len(set(word)) == n:",
+        "0"
+      ]
+    },
+    {
+      "id": "g20",
+      "start": 134,
+      "end": 137,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "if word[0] != … and len(set(word)) == n:",
+        "'0'"
+      ]
+    },
+    {
+      "id": "g21",
+      "start": 142,
+      "end": 145,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "if word[0] != '0' and …(set(word)) == n:",
+        "len"
+      ]
+    },
+    {
+      "id": "g22",
+      "start": 146,
+      "end": 149,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "if word[0] != '0' and len(…(word)) == n:",
+        "set"
+      ]
+    },
+    {
+      "id": "g23",
+      "start": 150,
+      "end": 154,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "if …[0] != '0' and len(set(word)) == n:",
+        "word"
+      ]
+    },
+    {
+      "id": "g24",
+      "start": 160,
+      "end": 161,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "if word[0] != '0' a…d len(set(word)) == n:",
+        "n"
+      ]
+    },
+    {
+      "id": "g25",
+      "start": 171,
+      "end": 181,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "Выполни шаг алгоритма: count += 1",
+        "count += 1"
+      ]
+    },
+    {
+      "id": "g26",
+      "start": 171,
+      "end": 176,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "… += 1",
+        "count"
+      ]
+    },
+    {
+      "id": "g27",
+      "start": 180,
+      "end": 181,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "count += …",
+        "1"
+      ]
+    },
+    {
+      "id": "g28",
+      "start": 182,
+      "end": 194,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "Выведи требуемый результат.",
+        "print(count)"
+      ]
+    },
+    {
+      "id": "g29",
+      "start": 182,
+      "end": 187,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "…(count)",
+        "print"
+      ]
+    },
+    {
+      "id": "g30",
+      "start": 188,
+      "end": 193,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+        "print(…)",
+        "count"
+      ]
+    }
+  ],
+  "fullCodeHints": [
+    "Посчитай n-значные числа с разными цифрами из alphabet. Символы alphabet различны и упорядочены.",
+    "Выполни шаг алгоритма: count += 1",
+    "from itertools import product, permutations\ncount = 0\nfor index, word in enumerate(product(alphabet, repeat=n), 1):\n    if word[0] != '0' and len(set(word)) == n:\n        count += 1\nprint(count)\n"
+  ],
+  "tests": [
+    {
+      "id": "t1",
+      "variables": {
+        "alphabet": "012",
+        "n": 2
+      },
+      "expected": "4"
+    },
+    {
+      "id": "t2",
+      "variables": {
+        "alphabet": "0123",
+        "n": 3
+      },
+      "expected": "18"
+    }
+  ]
+}

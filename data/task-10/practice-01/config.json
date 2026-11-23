@@ -1,0 +1,271 @@
+{
+  "id": "10-01",
+  "task": 10,
+  "title": "Поиск целого слова",
+  "condition": "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра. Переменные задаёт тренажёр. Учебная отработка приёма линии № 10 по материалам ФИПИ; проверочные наборы учебные.",
+  "inputMode": "fixed",
+  "explanations": [
+    {
+      "line": 1,
+      "text": "Подключи инструмент стандартной библиотеки."
+    },
+    {
+      "line": 2,
+      "text": "Выполни шаг алгоритма: words = re.findall(r'\\w+', text.casefold())"
+    },
+    {
+      "line": 3,
+      "text": "Выведи требуемый результат."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "g1",
+      "start": 0,
+      "end": 9,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "Подключи инструмент стандартной библиотеки.",
+        "import re"
+      ]
+    },
+    {
+      "id": "g2",
+      "start": 7,
+      "end": 9,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "import …",
+        "re"
+      ]
+    },
+    {
+      "id": "g3",
+      "start": 10,
+      "end": 53,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "Выполни шаг алгоритма: words = re.findall(r'\\w+', text.casefold())",
+        "words = re.findall(r'\\w+', text.casefold())"
+      ]
+    },
+    {
+      "id": "g4",
+      "start": 10,
+      "end": 15,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "… = re.findall(r'\\w+', text.casefold())",
+        "words"
+      ]
+    },
+    {
+      "id": "g5",
+      "start": 18,
+      "end": 20,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "words = ….findall(r'\\w+', text.casefold())",
+        "re"
+      ]
+    },
+    {
+      "id": "g6",
+      "start": 21,
+      "end": 28,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "words = re.…(r'\\w+', text.casefold())",
+        "findall"
+      ]
+    },
+    {
+      "id": "g7",
+      "start": 29,
+      "end": 35,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "words = re.findall(…, text.casefold())",
+        "r'\\w+'"
+      ]
+    },
+    {
+      "id": "g8",
+      "start": 37,
+      "end": 41,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "words = re.findall(r'\\w+', ….casefold())",
+        "text"
+      ]
+    },
+    {
+      "id": "g9",
+      "start": 42,
+      "end": 50,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "words = re.findall(r'\\w+', text.…())",
+        "casefold"
+      ]
+    },
+    {
+      "id": "g10",
+      "start": 54,
+      "end": 89,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "Выведи требуемый результат.",
+        "print(words.count(word.casefold()))"
+      ]
+    },
+    {
+      "id": "g11",
+      "start": 54,
+      "end": 59,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "…(words.count(word.casefold()))",
+        "print"
+      ]
+    },
+    {
+      "id": "g12",
+      "start": 60,
+      "end": 65,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "print(….count(word.casefold()))",
+        "words"
+      ]
+    },
+    {
+      "id": "g13",
+      "start": 66,
+      "end": 71,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "print(words.…(word.casefold()))",
+        "count"
+      ]
+    },
+    {
+      "id": "g14",
+      "start": 72,
+      "end": 76,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "print(…s.count(word.casefold()))",
+        "word"
+      ]
+    },
+    {
+      "id": "g15",
+      "start": 77,
+      "end": 85,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+        "print(words.count(word.…()))",
+        "casefold"
+      ]
+    }
+  ],
+  "fullCodeHints": [
+    "Посчитай точные вхождения отдельного слова word в тексте text без учёта регистра.",
+    "Выполни шаг алгоритма: words = re.findall(r'\\w+', text.casefold())",
+    "import re\nwords = re.findall(r'\\w+', text.casefold())\nprint(words.count(word.casefold()))\n"
+  ],
+  "tests": [
+    {
+      "id": "t1",
+      "variables": {
+        "text": "Дом, домик и ДОМ.",
+        "word": "дом"
+      },
+      "expected": "2"
+    },
+    {
+      "id": "t2",
+      "variables": {
+        "text": "Лесной лес. Лес!",
+        "word": "лес"
+      },
+      "expected": "2"
+    }
+  ]
+}

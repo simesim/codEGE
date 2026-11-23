@@ -1,0 +1,709 @@
+{
+  "id": "23-02",
+  "task": 23,
+  "title": "Обязательная точка траектории",
+  "condition": "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via? Переменные задаёт тренажёр. Учебная отработка приёма линии № 23 по материалам ФИПИ; проверочные наборы учебные.",
+  "inputMode": "fixed",
+  "explanations": [
+    {
+      "line": 1,
+      "text": "Выполни шаг алгоритма: def paths(a, b):"
+    },
+    {
+      "line": 2,
+      "text": "Выполни шаг алгоритма: counts = {a: 1}"
+    },
+    {
+      "line": 3,
+      "text": "Перебери допустимые значения."
+    },
+    {
+      "line": 4,
+      "text": "Перебери допустимые значения."
+    },
+    {
+      "line": 5,
+      "text": "Выполни шаг алгоритма: counts[y] = counts.get(y, 0) + counts.get(x, 0)"
+    },
+    {
+      "line": 6,
+      "text": "Верни результат для текущего случая."
+    },
+    {
+      "line": 7,
+      "text": "Выведи требуемый результат."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "g1",
+      "start": 0,
+      "end": 16,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "Выполни шаг алгоритма: def paths(a, b):",
+        "def paths(a, b):"
+      ]
+    },
+    {
+      "id": "g2",
+      "start": 4,
+      "end": 9,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "def …(a, b):",
+        "paths"
+      ]
+    },
+    {
+      "id": "g3",
+      "start": 10,
+      "end": 11,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "def p…ths(a, b):",
+        "a"
+      ]
+    },
+    {
+      "id": "g4",
+      "start": 13,
+      "end": 14,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "def paths(a, …):",
+        "b"
+      ]
+    },
+    {
+      "id": "g5",
+      "start": 21,
+      "end": 36,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "Выполни шаг алгоритма: counts = {a: 1}",
+        "counts = {a: 1}"
+      ]
+    },
+    {
+      "id": "g6",
+      "start": 21,
+      "end": 27,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "… = {a: 1}",
+        "counts"
+      ]
+    },
+    {
+      "id": "g7",
+      "start": 31,
+      "end": 32,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "counts = {…: 1}",
+        "a"
+      ]
+    },
+    {
+      "id": "g8",
+      "start": 34,
+      "end": 35,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "counts = {a: …}",
+        "1"
+      ]
+    },
+    {
+      "id": "g9",
+      "start": 41,
+      "end": 62,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "Перебери допустимые значения.",
+        "for x in range(a, b):"
+      ]
+    },
+    {
+      "id": "g10",
+      "start": 45,
+      "end": 46,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "for … in range(a, b):",
+        "x"
+      ]
+    },
+    {
+      "id": "g11",
+      "start": 50,
+      "end": 55,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "for x in …(a, b):",
+        "range"
+      ]
+    },
+    {
+      "id": "g12",
+      "start": 56,
+      "end": 57,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "for x in r…nge(a, b):",
+        "a"
+      ]
+    },
+    {
+      "id": "g13",
+      "start": 59,
+      "end": 60,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "for x in range(a, …):",
+        "b"
+      ]
+    },
+    {
+      "id": "g14",
+      "start": 71,
+      "end": 95,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "Перебери допустимые значения.",
+        "for y in (x + 1, 2 * x):"
+      ]
+    },
+    {
+      "id": "g15",
+      "start": 75,
+      "end": 76,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "for … in (x + 1, 2 * x):",
+        "y"
+      ]
+    },
+    {
+      "id": "g16",
+      "start": 81,
+      "end": 82,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "for y in (… + 1, 2 * x):",
+        "x"
+      ]
+    },
+    {
+      "id": "g17",
+      "start": 85,
+      "end": 86,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "for y in (x + …, 2 * x):",
+        "1"
+      ]
+    },
+    {
+      "id": "g18",
+      "start": 88,
+      "end": 89,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "for y in (x + 1, … * x):",
+        "2"
+      ]
+    },
+    {
+      "id": "g19",
+      "start": 92,
+      "end": 93,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "for y in (… + 1, 2 * x):",
+        "x"
+      ]
+    },
+    {
+      "id": "g20",
+      "start": 108,
+      "end": 155,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "Выполни шаг алгоритма: counts[y] = counts.get(y, 0) + counts.get(x, 0)",
+        "counts[y] = counts.get(y, 0) + counts.get(x, 0)"
+      ]
+    },
+    {
+      "id": "g21",
+      "start": 108,
+      "end": 114,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "…[y] = counts.get(y, 0) + counts.get(x, 0)",
+        "counts"
+      ]
+    },
+    {
+      "id": "g22",
+      "start": 115,
+      "end": 116,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "counts[…] = counts.get(y, 0) + counts.get(x, 0)",
+        "y"
+      ]
+    },
+    {
+      "id": "g23",
+      "start": 120,
+      "end": 126,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "…[y] = counts.get(y, 0) + counts.get(x, 0)",
+        "counts"
+      ]
+    },
+    {
+      "id": "g24",
+      "start": 127,
+      "end": 130,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "counts[y] = counts.…(y, 0) + counts.get(x, 0)",
+        "get"
+      ]
+    },
+    {
+      "id": "g25",
+      "start": 131,
+      "end": 132,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "counts[…] = counts.get(y, 0) + counts.get(x, 0)",
+        "y"
+      ]
+    },
+    {
+      "id": "g26",
+      "start": 134,
+      "end": 135,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "counts[y] = counts.get(y, …) + counts.get(x, 0)",
+        "0"
+      ]
+    },
+    {
+      "id": "g27",
+      "start": 139,
+      "end": 145,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "…[y] = counts.get(y, 0) + counts.get(x, 0)",
+        "counts"
+      ]
+    },
+    {
+      "id": "g28",
+      "start": 146,
+      "end": 149,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "counts[y] = counts.…(y, 0) + counts.get(x, 0)",
+        "get"
+      ]
+    },
+    {
+      "id": "g29",
+      "start": 150,
+      "end": 151,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "counts[y] = counts.get(y, 0) + counts.get(…, 0)",
+        "x"
+      ]
+    },
+    {
+      "id": "g30",
+      "start": 153,
+      "end": 154,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "counts[y] = counts.get(y, …) + counts.get(x, 0)",
+        "0"
+      ]
+    },
+    {
+      "id": "g31",
+      "start": 160,
+      "end": 183,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "Верни результат для текущего случая.",
+        "return counts.get(b, 0)"
+      ]
+    },
+    {
+      "id": "g32",
+      "start": 167,
+      "end": 173,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "return ….get(b, 0)",
+        "counts"
+      ]
+    },
+    {
+      "id": "g33",
+      "start": 174,
+      "end": 177,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "return counts.…(b, 0)",
+        "get"
+      ]
+    },
+    {
+      "id": "g34",
+      "start": 178,
+      "end": 179,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "return counts.get(…, 0)",
+        "b"
+      ]
+    },
+    {
+      "id": "g35",
+      "start": 181,
+      "end": 182,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "return counts.get(b, …)",
+        "0"
+      ]
+    },
+    {
+      "id": "g36",
+      "start": 184,
+      "end": 229,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "Выведи требуемый результат.",
+        "print(paths(start, via) * paths(via, finish))"
+      ]
+    },
+    {
+      "id": "g37",
+      "start": 184,
+      "end": 189,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "…(paths(start, via) * paths(via, finish))",
+        "print"
+      ]
+    },
+    {
+      "id": "g38",
+      "start": 190,
+      "end": 195,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "print(…(start, via) * paths(via, finish))",
+        "paths"
+      ]
+    },
+    {
+      "id": "g39",
+      "start": 196,
+      "end": 201,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "print(paths(…, via) * paths(via, finish))",
+        "start"
+      ]
+    },
+    {
+      "id": "g40",
+      "start": 203,
+      "end": 206,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "print(paths(start, …) * paths(via, finish))",
+        "via"
+      ]
+    },
+    {
+      "id": "g41",
+      "start": 210,
+      "end": 215,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "print(…(start, via) * paths(via, finish))",
+        "paths"
+      ]
+    },
+    {
+      "id": "g42",
+      "start": 216,
+      "end": 219,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "print(paths(start, …) * paths(via, finish))",
+        "via"
+      ]
+    },
+    {
+      "id": "g43",
+      "start": 221,
+      "end": 227,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+        "print(paths(start, via) * paths(via, …))",
+        "finish"
+      ]
+    }
+  ],
+  "fullCodeHints": [
+    "Исполнитель прибавляет 1 или удваивает число. Сколько программ переводят start в finish через via?",
+    "Верни результат для текущего случая.",
+    "def paths(a, b):\n    counts = {a: 1}\n    for x in range(a, b):\n        for y in (x + 1, 2 * x):\n            counts[y] = counts.get(y, 0) + counts.get(x, 0)\n    return counts.get(b, 0)\nprint(paths(start, via) * paths(via, finish))\n"
+  ],
+  "tests": [
+    {
+      "id": "t1",
+      "variables": {
+        "start": 1,
+        "via": 4,
+        "finish": 10
+      },
+      "expected": "12"
+    },
+    {
+      "id": "t2",
+      "variables": {
+        "start": 2,
+        "via": 7,
+        "finish": 16
+      },
+      "expected": "9"
+    }
+  ]
+}

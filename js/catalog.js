@@ -32,11 +32,27 @@ function makeTaskCard(task, index) {
   expand.setAttribute('aria-hidden', 'true');
   summary.append(element('span', 'task-number', String(task.number)), copy, expand);
   const list = element('div', 'template-list');
+  const official = element('a', 'template-link', 'ФИПИ 2026 · условие № ' + task.number);
+  official.href = 'fipi/variant.pdf#page=' + (task.number + 1);
+  list.append(official);
+  if ([14, 15, 16, 17, 23, 24, 26, 27].includes(task.number)) {
+    const solution = element('a', 'text-link', 'Скачать решение официального варианта (Python)');
+    solution.href = 'fipi/solve_' + task.number + '.py';
+    solution.download = 'solve_' + task.number + '.py';
+    list.append(solution);
+  }
+  const attachments = {3:['3.ods'],9:['9.ods'],10:['10.odt'],17:['17.txt'],18:['18.ods'],22:['22.ods'],24:['24.txt'],26:['26.txt'],27:['27_A.txt','27_B.txt']};
+  for (const file of attachments[task.number] || []) {
+    const link = element('a', 'text-link', 'Скачать файл 1_' + file);
+    link.href = 'fipi/1_' + file;
+    link.download = '1_' + file;
+    list.append(link);
+  }
   for (const template of task.templates) {
     const article = element('article', 'template-item');
     const link = element('a', 'template-link');
     link.href = `theory.html?id=${encodeURIComponent(template.id)}`;
-    link.append(element('h4', '', template.title), element('span', 'template-arrow', '↗'));
+    link.append(element('h4', '', 'Учебный шаблон · ' + template.title), element('span', 'template-arrow', '↗'));
     link.lastElementChild.setAttribute('aria-hidden', 'true');
     const detail = element('div', 'template-progress');
     detail.dataset.progressId = template.id;

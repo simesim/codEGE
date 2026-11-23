@@ -59,6 +59,7 @@ async function initTheory() {
     document.querySelector('#task-label').textContent = `Задание № ${task.number} / ${task.title}`;
     document.querySelector('#template-title').textContent = config.title;
     document.querySelector('#template-condition').textContent = config.condition;
+    document.querySelector('#original-task').href = 'fipi/variant.pdf#page=' + (Number(config.task) + 1);
     const lines = prepareTheory(code, config.explanations);
     renderTheoryLines(lines, {
       code: document.querySelector('#template-code'),

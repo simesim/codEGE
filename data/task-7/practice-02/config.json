@@ -1,0 +1,228 @@
+{
+  "id": "07-02",
+  "task": 7,
+  "title": "Звук и передача данных",
+  "condition": "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх. Переменные задаёт тренажёр. Учебная отработка приёма линии № 7 по материалам ФИПИ; проверочные наборы учебные.",
+  "inputMode": "fixed",
+  "explanations": [
+    {
+      "line": 1,
+      "text": "Выполни шаг алгоритма: bits = seconds * rate * depth * channels"
+    },
+    {
+      "line": 2,
+      "text": "Выведи требуемый результат."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "g1",
+      "start": 0,
+      "end": 40,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх.",
+        "Выполни шаг алгоритма: bits = seconds * rate * depth * channels",
+        "bits = seconds * rate * depth * channels"
+      ]
+    },
+    {
+      "id": "g2",
+      "start": 0,
+      "end": 4,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх.",
+        "… = seconds * rate * depth * channels",
+        "bits"
+      ]
+    },
+    {
+      "id": "g3",
+      "start": 7,
+      "end": 14,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх.",
+        "bits = … * rate * depth * channels",
+        "seconds"
+      ]
+    },
+    {
+      "id": "g4",
+      "start": 17,
+      "end": 21,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх.",
+        "bits = seconds * … * depth * channels",
+        "rate"
+      ]
+    },
+    {
+      "id": "g5",
+      "start": 24,
+      "end": 29,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх.",
+        "bits = seconds * rate * … * channels",
+        "depth"
+      ]
+    },
+    {
+      "id": "g6",
+      "start": 32,
+      "end": 40,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх.",
+        "bits = seconds * rate * depth * …",
+        "channels"
+      ]
+    },
+    {
+      "id": "g7",
+      "start": 41,
+      "end": 75,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх.",
+        "Выведи требуемый результат.",
+        "print((bits + speed - 1) // speed)"
+      ]
+    },
+    {
+      "id": "g8",
+      "start": 41,
+      "end": 46,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх.",
+        "…((bits + speed - 1) // speed)",
+        "print"
+      ]
+    },
+    {
+      "id": "g9",
+      "start": 48,
+      "end": 52,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх.",
+        "print((… + speed - 1) // speed)",
+        "bits"
+      ]
+    },
+    {
+      "id": "g10",
+      "start": 55,
+      "end": 60,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх.",
+        "print((bits + … - 1) // speed)",
+        "speed"
+      ]
+    },
+    {
+      "id": "g11",
+      "start": 63,
+      "end": 64,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх.",
+        "print((bits + speed - …) // speed)",
+        "1"
+      ]
+    },
+    {
+      "id": "g12",
+      "start": 69,
+      "end": 74,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх.",
+        "print((bits + … - 1) // speed)",
+        "speed"
+      ]
+    }
+  ],
+  "fullCodeHints": [
+    "Запись длится seconds секунд при частоте rate Гц, глубине depth бит и числе каналов channels. Канал передаёт speed бит/с. Выведи время передачи в целых секундах с округлением вверх.",
+    "Выполни шаг алгоритма: bits = seconds * rate * depth * channels",
+    "bits = seconds * rate * depth * channels\nprint((bits + speed - 1) // speed)\n"
+  ],
+  "tests": [
+    {
+      "id": "t1",
+      "variables": {
+        "seconds": 2,
+        "rate": 8000,
+        "depth": 8,
+        "channels": 1,
+        "speed": 64000
+      },
+      "expected": "2"
+    },
+    {
+      "id": "t2",
+      "variables": {
+        "seconds": 3,
+        "rate": 44100,
+        "depth": 16,
+        "channels": 2,
+        "speed": 128000
+      },
+      "expected": "34"
+    }
+  ]
+}

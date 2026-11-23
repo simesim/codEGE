@@ -1,0 +1,196 @@
+{
+  "id": "11-02",
+  "task": 11,
+  "title": "Восстановление длины",
+  "condition": "Идентификатор занимает не более extra байтов. Найди наибольшую длину для алфавита alphabet. Переменные задаёт тренажёр. Учебная отработка приёма линии № 11 по материалам ФИПИ; проверочные наборы учебные.",
+  "inputMode": "fixed",
+  "explanations": [
+    {
+      "line": 1,
+      "text": "Выполни шаг алгоритма: bits = (alphabet - 1).bit_length()"
+    },
+    {
+      "line": 2,
+      "text": "Выведи требуемый результат."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "g1",
+      "start": 0,
+      "end": 34,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Идентификатор занимает не более extra байтов. Найди наибольшую длину для алфавита alphabet.",
+        "Выполни шаг алгоритма: bits = (alphabet - 1).bit_length()",
+        "bits = (alphabet - 1).bit_length()"
+      ]
+    },
+    {
+      "id": "g2",
+      "start": 0,
+      "end": 4,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Идентификатор занимает не более extra байтов. Найди наибольшую длину для алфавита alphabet.",
+        "… = (alphabet - 1).bit_length()",
+        "bits"
+      ]
+    },
+    {
+      "id": "g3",
+      "start": 8,
+      "end": 16,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Идентификатор занимает не более extra байтов. Найди наибольшую длину для алфавита alphabet.",
+        "bits = (… - 1).bit_length()",
+        "alphabet"
+      ]
+    },
+    {
+      "id": "g4",
+      "start": 19,
+      "end": 20,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Идентификатор занимает не более extra байтов. Найди наибольшую длину для алфавита alphabet.",
+        "bits = (alphabet - …).bit_length()",
+        "1"
+      ]
+    },
+    {
+      "id": "g5",
+      "start": 22,
+      "end": 32,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Идентификатор занимает не более extra байтов. Найди наибольшую длину для алфавита alphabet.",
+        "bits = (alphabet - 1).…()",
+        "bit_length"
+      ]
+    },
+    {
+      "id": "g6",
+      "start": 35,
+      "end": 59,
+      "kind": "line",
+      "levels": [
+        50,
+        75
+      ],
+      "hints": [
+        "Идентификатор занимает не более extra байтов. Найди наибольшую длину для алфавита alphabet.",
+        "Выведи требуемый результат.",
+        "print(extra * 8 // bits)"
+      ]
+    },
+    {
+      "id": "g7",
+      "start": 35,
+      "end": 40,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Идентификатор занимает не более extra байтов. Найди наибольшую длину для алфавита alphabet.",
+        "…(extra * 8 // bits)",
+        "print"
+      ]
+    },
+    {
+      "id": "g8",
+      "start": 41,
+      "end": 46,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Идентификатор занимает не более extra байтов. Найди наибольшую длину для алфавита alphabet.",
+        "print(… * 8 // bits)",
+        "extra"
+      ]
+    },
+    {
+      "id": "g9",
+      "start": 49,
+      "end": 50,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Идентификатор занимает не более extra байтов. Найди наибольшую длину для алфавита alphabet.",
+        "print(extra * … // bits)",
+        "8"
+      ]
+    },
+    {
+      "id": "g10",
+      "start": 54,
+      "end": 58,
+      "kind": "element",
+      "levels": [
+        15,
+        30
+      ],
+      "hints": [
+        "Идентификатор занимает не более extra байтов. Найди наибольшую длину для алфавита alphabet.",
+        "print(extra * 8 // …)",
+        "bits"
+      ]
+    }
+  ],
+  "fullCodeHints": [
+    "Идентификатор занимает не более extra байтов. Найди наибольшую длину для алфавита alphabet.",
+    "Выполни шаг алгоритма: bits = (alphabet - 1).bit_length()",
+    "bits = (alphabet - 1).bit_length()\nprint(extra * 8 // bits)\n"
+  ],
+  "tests": [
+    {
+      "id": "t1",
+      "variables": {
+        "alphabet": 9,
+        "length": 6,
+        "extra": 8,
+        "count": 15
+      },
+      "expected": "16"
+    },
+    {
+      "id": "t2",
+      "variables": {
+        "alphabet": 33,
+        "length": 11,
+        "extra": 40,
+        "count": 10
+      },
+      "expected": "53"
+    }
+  ]
+}
