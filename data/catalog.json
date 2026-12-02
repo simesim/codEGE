@@ -1,13 +1,321 @@
 {
+  "examYear": 2027,
+  "note": "По утверждённой модели ФИПИ на ноябрь 2026 года. Дополнительные материалы из проектной демоверсии отмечены особо.",
   "tasks": [
     {
+      "number": 1,
+      "title": "Графы и таблицы дорог",
+      "templates": [
+        {
+          "id": "01-alg-01",
+          "title": "Как сопоставлять граф и таблицу",
+          "path": "task-01/roads",
+          "mode": "algorithm"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Таблицы истинности",
+      "templates": [
+        {
+          "id": "02-01",
+          "title": "Строки таблицы истинности",
+          "path": "task-02/truth-table",
+          "mode": "code"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Реляционные базы данных",
+      "templates": [
+        {
+          "id": "03-01",
+          "title": "Соединение двух таблиц по ID",
+          "path": "task-03/database-join",
+          "mode": "code"
+        },
+        {
+          "id": "03-alg-01",
+          "title": "Связи между таблицами",
+          "path": "task-03/database",
+          "mode": "algorithm"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Условие Фано",
+      "templates": [
+        {
+          "id": "04-alg-01",
+          "title": "Префиксные коды и условие Фано",
+          "path": "task-04/fano",
+          "mode": "algorithm"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Двоичные алгоритмы",
+      "templates": [
+        {
+          "id": "05-01",
+          "title": "Дописывание битов",
+          "path": "task-05/binary-transform",
+          "mode": "code"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Исполнители и координаты",
+      "templates": [
+        {
+          "id": "06-01",
+          "title": "Координаты исполнителя",
+          "path": "task-06/robot-track",
+          "mode": "code"
+        },
+        {
+          "id": "06-alg-02",
+          "title": "Точки внутри рисунка Черепахи",
+          "path": "task-06/turtle-points",
+          "mode": "algorithm"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Кодирование графики и звука",
+      "templates": [
+        {
+          "id": "07-alg-01",
+          "title": "Объём изображения и звука",
+          "path": "task-07/media",
+          "mode": "algorithm"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Комбинаторика и слова",
+      "templates": [
+        {
+          "id": "08-01",
+          "title": "Перебор слов по условию",
+          "path": "task-08/word-combo",
+          "mode": "code"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Электронные таблицы",
+      "templates": [
+        {
+          "id": "09-01",
+          "title": "Тройки чисел из таблицы",
+          "path": "task-09/spreadsheet-data",
+          "mode": "code"
+        },
+        {
+          "id": "09-alg-01",
+          "title": "Решение через электронную таблицу",
+          "path": "task-09/table-formulas",
+          "mode": "algorithm"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Поиск в текстовом документе",
+      "templates": [
+        {
+          "id": "10-alg-01",
+          "title": "Поиск информации в документе",
+          "path": "task-10/text-search",
+          "mode": "algorithm"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Информационный объём",
+      "templates": [
+        {
+          "id": "11-alg-01",
+          "title": "Информационный объём записи",
+          "path": "task-11/encoding",
+          "mode": "algorithm"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Строковые исполнители",
+      "templates": [
+        {
+          "id": "12-01",
+          "title": "Редактор строк: замены",
+          "path": "task-12/string-executor",
+          "mode": "code"
+        }
+      ]
+    },
+    {
       "number": 13,
-      "title": "IP-адреса",
+      "title": "IP-адреса и маски сети",
       "templates": [
         {
           "id": "13-01",
           "title": "Подсчёт адресов по условию",
           "path": "task-13/count-addresses"
+        },
+        {
+          "id": "13-alg-02",
+          "title": "Маска сети вручную",
+          "path": "task-13/subnet-method",
+          "mode": "algorithm"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Системы счисления",
+      "templates": [
+        {
+          "id": "14-01",
+          "title": "Нули в системе счисления",
+          "path": "task-14/base-zeros",
+          "mode": "code"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "title": "Логика и параметр",
+      "templates": [
+        {
+          "id": "15-01",
+          "title": "Параметр A в логическом условии",
+          "path": "task-15/logic-parameter",
+          "mode": "code"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "title": "Рекурсия и вычисления",
+      "templates": [
+        {
+          "id": "16-01",
+          "title": "Рекуррентная функция F(n)",
+          "path": "task-16/recurrence",
+          "mode": "code"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "title": "Числовые последовательности",
+      "templates": [
+        {
+          "id": "17-01",
+          "title": "Соседние нечётные числа",
+          "path": "task-17/odd-pairs",
+          "mode": "code"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "title": "Робот и электронные таблицы",
+      "templates": [
+        {
+          "id": "18-01",
+          "title": "Робот: максимальная сумма",
+          "path": "task-18/robot-dp",
+          "mode": "code"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "title": "Теория игр: первый ход",
+      "templates": [
+        {
+          "id": "19-01",
+          "title": "Победа за один ход",
+          "path": "task-19/game-first",
+          "mode": "code"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Теория игр: второй ход",
+      "templates": [
+        {
+          "id": "20-01",
+          "title": "Гарантированная победа следующим ходом",
+          "path": "task-20/game-second",
+          "mode": "code"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "title": "Теория игр: стратегия Вани",
+      "templates": [
+        {
+          "id": "21-01",
+          "title": "Гарантия выигрыша второго игрока",
+          "path": "task-21/game-opponent",
+          "mode": "code"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "title": "Параллельные процессы",
+      "templates": [
+        {
+          "id": "22-01",
+          "title": "Время параллельных процессов на Python",
+          "path": "task-22/schedule-code",
+          "mode": "code"
+        },
+        {
+          "id": "22-alg-01",
+          "title": "Зависимости и расписание процессов",
+          "path": "task-22/processes",
+          "mode": "algorithm"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "title": "Количество программ исполнителя",
+      "templates": [
+        {
+          "id": "23-01",
+          "title": "Число программ исполнителя",
+          "path": "task-23/count-programs",
+          "mode": "code"
+        },
+        {
+          "id": "23-alg-03",
+          "title": "Число программ без кода",
+          "path": "task-23/paths-hand",
+          "mode": "algorithm"
+        },
+        {
+          "id": "23-bonus",
+          "title": "Дополнительно: пути в графе (архив проекта ЕГЭ-2027)",
+          "path": "task-23/graph-bonus",
+          "mode": "code"
         }
       ]
     },
@@ -24,6 +332,48 @@
           "id": "24-08",
           "title": "Ровно K букв",
           "path": "task-24/exact-k-a"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "title": "Делители и маски чисел",
+      "templates": [
+        {
+          "id": "25-01",
+          "title": "Поиск чисел по делителям",
+          "path": "task-25/divisors",
+          "mode": "code"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "title": "Сортировка и моделирование",
+      "templates": [
+        {
+          "id": "26-01",
+          "title": "Максимум непересекающихся интервалов",
+          "path": "task-26/intervals",
+          "mode": "code"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "title": "Обработка больших данных",
+      "templates": [
+        {
+          "id": "27-01",
+          "title": "Количество пар с суммой, кратной 3",
+          "path": "task-27/remainder-pairs",
+          "mode": "code"
+        },
+        {
+          "id": "27-02",
+          "title": "Группы частиц по энергии (практика)",
+          "path": "task-27/energy-groups",
+          "mode": "code"
         }
       ]
     }

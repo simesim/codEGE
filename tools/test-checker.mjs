@@ -27,6 +27,6 @@ await assert.rejects(()=>loadTests({tests:[{id:'x',expected:'1',files:{'../a':{t
 await assert.rejects(()=>loadTests({tests:[{id:'x',expected:'1',files:{'a':{path:'tests/../a'}}}]},new URL('file:///tmp/')));
 await assert.rejects(()=>loadTests({tests:[]},new URL('file:///tmp/')));
 const catalog=JSON.parse(await readFile(new URL('../data/catalog.json',import.meta.url),'utf8'));
-let count=0, declared=0; for(const t of catalog.tasks) for(const m of t.templates){ const url=new URL(`../data/${m.path}/config.json`,import.meta.url);const config=JSON.parse(await readFile(url,'utf8'));declared+=config.tests.length;count+=(await loadTests(config,new URL('.',url),async path=>({ok:true,text:()=>readFile(path,'utf8')}))).length; }
+let count=0, declared=0; for(const t of catalog.tasks) for(const m of t.templates){ if (m.mode === 'algorithm') continue; const url=new URL(`../data/${m.path}/config.json`,import.meta.url);const config=JSON.parse(await readFile(url,'utf8'));declared+=config.tests.length;count+=(await loadTests(config,new URL('.',url),async path=>({ok:true,text:()=>readFile(path,'utf8')}))).length; }
 assert.equal(count,declared);
 console.log(`OK: проверка результатов, загрузка данных, тайм-аут и перезапуск, ошибки загрузки и выполнения (имитация Worker); ${count} тестов прочитаны`);

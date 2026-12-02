@@ -12,7 +12,7 @@ root = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('validator', root/'tools/validate.py')
 v = importlib.util.module_from_spec(spec); spec.loader.exec_module(v)
 catalog = v.read_json(root/'data/catalog.json')
-task = catalog['tasks'][0]; entry = task['templates'][0]
+task = next(t for t in catalog['tasks'] if any(e.get('mode') != 'algorithm' for e in t['templates'])); entry = next(e for e in task['templates'] if e.get('mode') != 'algorithm')
 folder = root/'data'/entry['path']
 config = v.read_json(folder/'config.json'); code = (folder/'template.py').read_text(encoding='utf-8')
 

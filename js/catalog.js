@@ -27,7 +27,9 @@ function makeTaskCard(task, index) {
   card.dataset.task = String(task.number);
   const summary = element('summary');
   const copy = element('div', 'task-copy');
-  copy.append(element('h3', '', task.title), element('p', '', quantity(task.templates.length, ['шаблон', 'шаблона', 'шаблонов'])));
+  const codeCount = task.templates.filter(t => t.mode !== 'algorithm').length;
+  const algCount = task.templates.length - codeCount;
+  copy.append(element('h3', '', task.title), element('p', '', `${codeCount} код · ${algCount} алгоритм`));
   const expand = element('span', 'expand-icon');
   expand.setAttribute('aria-hidden', 'true');
   summary.append(element('span', 'task-number', String(task.number)), copy, expand);
@@ -36,10 +38,12 @@ function makeTaskCard(task, index) {
     const article = element('article', 'template-item');
     const link = element('a', 'template-link');
     link.href = `theory.html?id=${encodeURIComponent(template.id)}`;
-    link.append(element('h4', '', template.title), element('span', 'template-arrow', '↗'));
+    const alg = template.mode === 'algorithm';
+    const badge = element('span', `template-kind ${alg ? 'template-kind-algorithm' : 'template-kind-code'}`, alg ? 'Алгоритм' : 'Python');
+    link.append(element('h4', '', template.title), badge, element('span', 'template-arrow', '↗'));
     link.lastElementChild.setAttribute('aria-hidden', 'true');
     const detail = element('div', 'template-progress');
-    detail.dataset.progressId = template.id;
+    if (template.mode !== 'algorithm') detail.dataset.progressId = template.id; else detail.textContent = 'Пошаговый разбор без запуска Python';
     article.append(link, detail);
     list.append(article);
   }
@@ -74,7 +78,7 @@ async function initCatalog() {
   try {
     const catalog = await loadCatalog();
     const total = catalog.tasks.reduce((sum, task) => sum + task.templates.length, 0);
-    count.textContent = `${quantity(catalog.tasks.length, ['раздел', 'раздела', 'разделов'])} / ${quantity(total, ['шаблон', 'шаблона', 'шаблонов'])}`;
+    count.textContent = `${quantity(catalog.tasks.length, ['раздел', 'раздела', 'разделов'])} / ${quantity(total, ['материал', 'материала', 'материалов'])}`;
     if (!catalog.tasks.length) {
       showStatus('Задания пока не добавлены.');
       return;

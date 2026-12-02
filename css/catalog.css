@@ -449,7 +449,7 @@ h2 span {
     color: var(--muted);
     font-size: 13px;
 }
-/* YesCoding: голубой постер с мышонком, светлые карточки заданий. */
+/* YesCoding: голубой постер с бульдогом Джузом, светлые карточки заданий. */
 .hero-art { background: #4A90E2; }
 .hero-art::after {
     content: '';
@@ -477,3 +477,4 @@ h2 span { color: var(--lime); }
     .hero-art::after { width: 43px; }
     .mascot-picture { width: 67%; }
 }
+.template-kind{margin:0 .5rem;vertical-align:middle}

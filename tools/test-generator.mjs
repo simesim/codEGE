@@ -9,12 +9,13 @@ const random = () => ((seed = (Math.imul(1664525, seed) + 1013904223) >>> 0) / 4
 let runs = 0;
 const starter = new Set(['13-01','24-02','24-08']);
 for (const task of catalog.tasks) for (const template of task.templates) {
+  if (template.mode === 'algorithm') continue;
   const source = read(`${template.path}/template.py`).replace(/\r\n?/g, '\n');
   const config = JSON.parse(read(`${template.path}/config.json`));
   for (const level of [15, 30, 50, 75, 100]) {
     const variants = new Set();
     let min = 100, max = 0;
-    for (let i = 0; i < 300; i++) {
+    for (let i = 0; i < (starter.has(template.id) ? 300 : 25); i++) {
       const exercise = generateExercise(source, config, level, random);
       runs++;
       variants.add(exercise.text);

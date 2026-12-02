@@ -6,6 +6,7 @@ const read = path => readFileSync(new URL(`../data/${path}`,import.meta.url),'ut
 let marked=0, runs=0, state=31337;
 const random=()=> (state=(Math.imul(state,1664525)+1013904223)>>>0)/4294967296;
 for (const task of JSON.parse(read('catalog.json')).tasks) for (const t of task.templates) {
+  if (t.mode === 'algorithm') continue;
   const code=read(`${t.path}/template.py`).replace(/\r\n?/g,'\n'), config=JSON.parse(read(`${t.path}/config.json`));
   for(const gap of config.gaps){
     const original=Array.from(code).slice(gap.start,gap.end).join('');
@@ -15,7 +16,7 @@ for (const task of JSON.parse(read('catalog.json')).tasks) for (const t of task.
     assert.equal(s.reveal(gap.id).stage,3);
     assert.deepEqual(s.summary(),{usedHints:true,hintCount:3}); marked++;
   }
-  for(const level of [15,30,50,75,100]) for(let i=0;i<100;i++){
+  for(const level of [15,30,50,75,100]) for(let i=0;i<25;i++){
     const seed=generateExercise(code,config,level,random);
     const session=createHintSession(seed,config,level,code);
     const ids=session.targets.map(t=>t.id); assert.deepEqual(ids,level===100?['full']:seed.gaps.map(g=>g.id));

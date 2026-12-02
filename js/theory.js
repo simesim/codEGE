@@ -59,6 +59,34 @@ async function initTheory() {
     document.querySelector('#task-label').textContent = `Задание № ${task.number} / ${task.title}`;
     document.querySelector('#template-title').textContent = config.title;
     document.querySelector('#template-condition').textContent = config.condition;
+    if (config.mode === 'algorithm') {
+      document.querySelector('.code-section').hidden = true;
+      document.querySelector('.difficulty-section').hidden = true;
+      const panel = document.querySelector('#algorithm-panel');
+      panel.hidden = false;
+      document.querySelector('#algorithm-steps').replaceChildren(...config.steps.map((text, index) => {
+        const li = document.createElement('li');
+        const title = document.createElement('strong');
+        title.textContent = `Шаг ${index + 1}`;
+        const p = document.createElement('p'); p.textContent = text;
+        li.append(title, p);
+        return li;
+      }));
+      document.querySelector('#algorithm-example-text').textContent = config.example;
+      const errors = config.mistakes || [];
+      const mistakesPanel = document.querySelector('#algorithm-mistakes');
+      mistakesPanel.hidden = !errors.length;
+      document.querySelector('#algorithm-mistake-list').replaceChildren(...errors.map(text => {
+        const li = document.createElement('li'); li.textContent = text; return li;
+      }));
+      status.hidden = true;
+      status.replaceChildren();
+      content.hidden = false;
+      return;
+    }
+    document.querySelector('.code-section').hidden = false;
+    document.querySelector('.difficulty-section').hidden = false;
+    document.querySelector('#algorithm-panel').hidden = true;
     const lines = prepareTheory(code, config.explanations);
     renderTheoryLines(lines, {
       code: document.querySelector('#template-code'),

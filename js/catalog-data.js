@@ -48,12 +48,15 @@ export async function loadTemplate(id) {
   if (!match) return null;
   const { task, template } = match;
   const folder = new URL(`${template.path}/`, dataRoot);
-  const [config, code] = await Promise.all([
-    fetchFile(new URL('config.json', folder)),
-    fetchFile(new URL('template.py', folder), 'text')
-  ]);
-  if (!config || config.id !== template.id || config.task !== task.number || config.title !== template.title || !isText(config.condition) || !Array.isArray(config.explanations) || !isText(code)) {
-    throw new Error('Несогласованные данные шаблона');
+  const config = await fetchFile(new URL('config.json', folder));
+  if (!config || config.id !== template.id || config.task !== task.number || config.title !== template.title || !isText(config.condition)) {
+    throw new Error('Несогласованные данные материала');
   }
+  if (config.mode === 'algorithm') {
+    if (!Array.isArray(config.steps) || !config.steps.length || config.steps.some(step => !isText(step)) || !isText(config.example)) throw new Error('Неполный алгоритм');
+    return { task, template, config, code: null, folder };
+  }
+  const code = await fetchFile(new URL('template.py', folder), 'text');
+  if (!Array.isArray(config.explanations) || !isText(code)) throw new Error('Несогласованный шаблон Python');
   return { task, template, config, code, folder };
 }

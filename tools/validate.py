@@ -144,7 +144,15 @@ def validate(root):
                 need(isinstance(entry, dict) and isinstance(entry.get('id'), str) and IDENT.fullmatch(entry['id']) and entry['id'] not in seen and text(entry.get('title')) and isinstance(entry.get('path'), str) and PATH.fullmatch(entry['path']) and entry['path'] not in paths, 'Некорректная или повторная запись каталога')
                 seen.add(entry['id']); paths.add(entry['path'])
                 folder = inside(root/'data', entry['path'])
-                cfg = read_json(folder/'config.json'); code = (folder/'template.py').read_text(encoding='utf-8')
+                cfg = read_json(folder/'config.json')
+                if cfg.get('mode') == 'algorithm':
+                    need(cfg.get('id') == entry['id'] and cfg.get('task') == task['number'] and cfg.get('title') == entry['title'], 'Алгоритм не соответствует каталогу')
+                    need(text(cfg.get('condition')) and text(cfg.get('example')), 'Нет условия или примера алгоритма')
+                    need(isinstance(cfg.get('steps'), list) and len(cfg['steps']) >= 3 and all(text(x) for x in cfg['steps']), 'Неполные шаги алгоритма')
+                    n += 1
+                    print(f'OK {entry["id"]}: пошаговый алгоритм ({len(cfg["steps"])} шагов)')
+                    continue
+                code = (folder/'template.py').read_text(encoding='utf-8')
                 gaps = validate_config(cfg, code, entry, task)
                 count = 0; failures = []
                 for tid, expected, payload in read_tests(cfg, folder):

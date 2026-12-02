@@ -460,3 +460,22 @@ button.code-line:focus-visible {
 .difficulty-option:has(input:checked) { background: #E6F3FF; color: #1762B5; border-color: var(--lime); }
 .difficulty-option:has(input:checked) small { color: #1762B5; }
 .line-nav button:not(:disabled):hover { background: #E6F3FF; color: #1762B5; }
+
+/* Материалы без Python и типы карточек */
+.template-kind{display:inline-flex;align-items:center;font-size:.73rem;font-weight:800;letter-spacing:.025em;padding:.35rem .65rem;border-radius:20px;white-space:nowrap;background:#e8f3ff;color:#2464a7}
+.template-kind-algorithm{background:#e8f6f2;color:#116958}
+.template-kind-code{background:#e8f3ff;color:#2464a7}
+.algorithm-panel{max-width:970px;margin:36px 0 90px}
+.algorithm-intro{background:#e8f3ff;border:1px solid #cfe5fc;border-radius:18px;padding:27px 32px;margin-bottom:20px}
+.algorithm-intro h2{color:#17212f;font-size:clamp(1.6rem,3vw,2.2rem);margin:10px 0}
+.algorithm-intro p{color:#596674;margin:0}
+.algorithm-tag{display:inline-block;font-size:.72rem;font-weight:800;color:#2464a7;letter-spacing:.08em}
+.algorithm-steps{counter-reset:alg;list-style:none;padding:0;display:grid;gap:14px}
+.algorithm-steps li{position:relative;background:#fff;border:1px solid #dfe6ee;border-radius:15px;padding:20px 24px 20px 73px;color:#17212f}
+.algorithm-steps li:before{content:counter(alg);counter-increment:alg;position:absolute;left:20px;top:20px;width:34px;height:34px;border-radius:10px;background:#4a90e2;color:#fff;display:grid;place-items:center;font-weight:800}
+.algorithm-steps li strong{font-size:1rem}
+.algorithm-steps li p{line-height:1.55;color:#596674;margin:7px 0 0}
+.algorithm-example,.algorithm-mistakes{border-radius:15px;padding:23px 26px;background:#e8f6f2;border:1px solid #c8e9df;margin:22px 0}
+.algorithm-example h3,.algorithm-mistakes h3{margin:0 0 10px;color:#146e5c}.algorithm-example p{margin:0;color:#24443e;line-height:1.6}
+.algorithm-mistakes{background:#fff8e9;border-color:#f5dcab}.algorithm-mistakes h3{color:#8f5b0d}.algorithm-mistakes li{margin:8px 0;color:#654512;line-height:1.5}
+@media (max-width:640px){.algorithm-intro{padding:21px}.algorithm-steps li{padding:17px 18px 17px 65px}.algorithm-steps li:before{left:16px;top:19px;width:32px;height:32px}}

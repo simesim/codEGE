@@ -14,6 +14,7 @@ def norm(s): return ' '.join(s.split())
 n = 0
 for config_path in root.glob('data/task-*/*/config.json'):
     cfg = json.loads(config_path.read_text(encoding='utf-8'))
+    if cfg.get('mode') == 'algorithm': continue
     code = config_path.with_name('template.py').read_text(encoding='utf-8')
     for test in cfg['tests']:
         files = {name: value['text'] if 'text' in value else (config_path.parent / value['path']).read_text(encoding='utf-8') for name, value in test.get('files', {}).items()}

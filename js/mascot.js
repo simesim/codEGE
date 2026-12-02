@@ -1,13 +1,13 @@
-/* Реакции мышонка YesCoding на этапы тренировки. Анимации не влияют на проверку кода. */
+/* Реакции бульдога Джуза YesCoding на этапы тренировки. Анимации не влияют на проверку кода. */
 export const MASCOT_REACTIONS = Object.freeze({
-  idle: { text: 'Можно начинать.', image: 'mouse-head.gif', still: 'mouse-head.png' },
-  loading: { text: 'Загружаем Python. Пока можно писать код.', image: 'mouse-writing.gif', still: 'mouse-writing.png' },
-  ready: { text: 'Готов проверить твой код.', image: 'mouse-head.gif', still: 'mouse-head.png' },
-  hint: { text: 'Подсказка открыта. Попробуй продолжить самостоятельно.', image: 'mouse-writing.gif', still: 'mouse-writing.png' },
-  checking: { text: 'Проверяю решение…', image: 'mouse-writing.gif', still: 'mouse-writing.png' },
-  error: { text: 'Проверь результаты в консоли и попробуй ещё раз.', image: 'mouse-writing.gif', still: 'mouse-writing.png' },
-  unavailable: { text: 'Python не загрузился. Написанный код остаётся в редакторе.', image: 'mouse-head.gif', still: 'mouse-head.png' },
-  success: { text: 'Отлично! Все тесты пройдены.', image: 'mouse-heart.gif', still: 'mouse-heart.png' }
+  idle: { text: 'Можно начинать.', image: 'juz-head.gif', still: 'juz-head.png' },
+  loading: { text: 'Загружаем Python. Пока можно писать код.', image: 'juz-writing.gif', still: 'juz-writing.png' },
+  ready: { text: 'Готов проверить твой код.', image: 'juz-head.gif', still: 'juz-head.png' },
+  hint: { text: 'Подсказка открыта. Попробуй продолжить самостоятельно.', image: 'juz-writing.gif', still: 'juz-writing.png' },
+  checking: { text: 'Проверяю решение…', image: 'juz-writing.gif', still: 'juz-writing.png' },
+  error: { text: 'Проверь результаты в консоли и попробуй ещё раз.', image: 'juz-writing.gif', still: 'juz-writing.png' },
+  unavailable: { text: 'Python не загрузился. Написанный код остаётся в редакторе.', image: 'juz-head.gif', still: 'juz-head.png' },
+  success: { text: 'Отлично! Все тесты пройдены.', image: 'juz-heart.gif', still: 'juz-heart.png' }
 });
 export function mountMascot(host) {
   const image = host.querySelector('img');
