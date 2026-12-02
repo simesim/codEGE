@@ -4,10 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#191919">
+    <meta name="theme-color" content="#FFFFFF">
     <title>Тренировка — CodEGE</title>
-    <link rel="icon" type="image/png" href="assets/mascot/owl.png">
-    <link rel="apple-touch-icon" href="assets/mascot/owl.png">
+    <link rel="icon" type="image/png" href="assets/mascot/mouse-head.png">
+    <link rel="apple-touch-icon" href="assets/mascot/mouse-head.png">
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="vendor/codemirror/codemirror.css">
     <link rel="stylesheet" href="css/trainer.css">
@@ -24,7 +24,7 @@
     <a class="skip-link" href="#main">К содержанию</a>
     <header class="header">
         <div class="container header-inner">
-            <a class="logo" href="index.html" aria-label="CodEGE — главная"><img src="assets/mascot/owl.png" alt="" width="38" height="38"><span>CodEGE<span class="logo-dot">.</span></span>
+            <a class="logo" href="index.html" aria-label="CodEGE — главная"><img src="assets/mascot/mouse-head.png" alt="" width="38" height="38"><span>CodEGE<span class="logo-dot">.</span></span>
             </a>
             <nav aria-label="Основная навигация"><a href="index.html#catalog">Задания</a><a href="index.html#how">Как заниматься</a></nav>
             <div class="countdown" title="Ориентировочная дата — 1 июня"><span>До ЕГЭ ≈</span> <strong id="days-counter">—</strong> <span>дн.</span></div>
@@ -37,10 +37,9 @@
             <div class="trainer-title-row">
                 <p id="task-label" class="task-label"></p><span id="level-label" class="level-label"></span></div>
             <h1 id="template-title"></h1>
-            <p>Учебный пример. <a id="original-task">Открыть официальное условие с формулами и рисунками</a></p>
             <p id="template-condition" class="template-condition"></p>
             <section id="success-panel" class="success-panel" hidden aria-labelledby="success-title">
-                <img src="assets/mascot/owl.png" alt="" width="130" height="130">
+                <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/mascot/mouse-heart.png"><img src="assets/mascot/mouse-heart.gif" alt="Мышонок YesCoding радуется успеху" width="130" height="130"></picture>
                 <div>
                     <p class="side-label">Тренировка завершена</p>
                     <h2 id="success-title" tabindex="-1">Все тесты пройдены!</h2>
@@ -64,7 +63,7 @@
                     <div class="editor-foot"><span id="edit-mode"></span><span id="gap-count"></span><span id="cursor-status">Стр. 1, ст. 1</span></div>
                 </section>
                 <aside class="side-panel">
-                    <div class="owl-area" id="mascot" data-state="idle"><img src="assets/mascot/owl.png" alt="Сова CodEGE">
+                    <div class="mascot-area" id="mascot" data-state="idle"><img src="assets/mascot/mouse-head.png" alt="Мышонок CodEGE">
                         <p data-mascot-message class="mascot-message" role="status"></p>
                     </div>
                     <div class="side-copy">

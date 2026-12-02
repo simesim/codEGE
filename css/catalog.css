@@ -21,7 +21,7 @@ h1 {
 }
 
 h1 span {
-    color: var(--lime);
+    color: var(--blue);
 }
 
 .hero-description {
@@ -59,7 +59,7 @@ h1 span {
     transform: rotate(14deg);
 }
 
-.owl-picture {
+.mascot-picture {
     position: relative;
     width: 82%;
     max-width: 365px;
@@ -67,7 +67,7 @@ h1 span {
     place-items: center;
 }
 
-.hero-owl {
+.hero-mascot {
     width: 100%;
     aspect-ratio: 362/380;
     object-fit: contain;
@@ -248,7 +248,7 @@ h2 span {
 }
 
 .step:nth-child(3) .step-number {
-    color: #b9c2ff;
+    color: var(--blue);
 }
 
 .step h3 {
@@ -340,7 +340,7 @@ h2 span {
         aspect-ratio: 1.45;
         max-width: 460px;
     }
-    .owl-picture {
+    .mascot-picture {
         width: 58%;
     }
     .task-grid,
@@ -448,4 +448,32 @@ h2 span {
 .progress-footer p {
     color: var(--muted);
     font-size: 13px;
+}
+/* YesCoding: голубой постер с мышонком, светлые карточки заданий. */
+.hero-art { background: #4A90E2; }
+.hero-art::after {
+    content: '';
+    position: absolute;
+    right: 20%; top: 44%;
+    width: 65px; aspect-ratio: 1;
+    background: #F8E71C;
+    clip-path: polygon(50% 0,58% 34%,82% 18%,66% 42%,100% 50%,66% 58%,82% 82%,58% 66%,50% 100%,42% 66%,18% 82%,34% 58%,0 50%,34% 42%,18% 18%,42% 34%);
+    pointer-events: none;
+}
+.art-decoration { color: #1ABC9C; }
+.mascot-picture { z-index: 1; width: 88%; max-width: 390px; }
+.hero-mascot { aspect-ratio: 1; object-fit: contain; }
+h1 span { color: var(--blue); }
+h2 span { color: var(--lime); }
+.task-card { box-shadow: 0 1px 3px rgba(24,56,94,.025); }
+.task-card:hover { border-color: #B5CDE7; box-shadow: 0 6px 22px rgba(39,101,178,.07); }
+.task-card-blue .task-number { background: var(--lime); }
+.task-card:not(.task-card-blue) .task-number { background: var(--blue); color: #fff; }
+.template-link:hover,.template-link:focus-visible { color: #2278C9; }
+.template-arrow { color: #2278C9; }
+.step:nth-child(2) .step-number { color: var(--violet); }
+.level-strip span:last-child { background: var(--blue); border-color: var(--blue); color: #fff; }
+@media (max-width:760px) {
+    .hero-art::after { width: 43px; }
+    .mascot-picture { width: 67%; }
 }

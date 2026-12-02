@@ -119,8 +119,8 @@
 }
 
 .cm-s-codege.CodeMirror {
-    background: #1d1d1d;
-    color: #f3f0e8;
+    background: #F7F9FC;
+    color: #171E2B;
     font: 15px/1.65 var(--mono);
     height: 390px;
 }
@@ -134,12 +134,12 @@
 }
 
 .cm-s-codege .CodeMirror-gutters {
-    background: #1d1d1d;
-    border-right: 1px solid #3a3a3a;
+    background: #F7F9FC;
+    border-right: 1px solid #E2E9F0;
 }
 
 .cm-s-codege .CodeMirror-linenumber {
-    color: #9a9a93;
+    color: #8A96A4;
     padding-inline: 8px;
 }
 
@@ -148,7 +148,7 @@
 }
 
 .cm-s-codege .CodeMirror-selected {
-    background: #4b5235;
+    background: #D9EAFE;
 }
 
 .cm-s-codege .CodeMirror-matchingbracket {
@@ -157,41 +157,41 @@
 }
 
 .cm-s-codege .CodeMirror-nonmatchingbracket {
-    color: #ff9f8f!important;
+    color: #D84848!important;
 }
 
 .cm-s-codege .cm-keyword {
-    color: #bba5f5;
+    color: #8053BB;
 }
 
 .cm-s-codege .cm-string {
-    color: #d8d897;
+    color: #21816E;
 }
 
 .cm-s-codege .cm-number {
-    color: #f1b788;
+    color: #C77706;
 }
 
 .cm-s-codege .cm-builtin,
 .cm-s-codege .cm-def {
-    color: #a5cce9;
+    color: #256AA8;
 }
 
 .cm-s-codege .cm-comment {
-    color: #a2a89a;
+    color: #748191;
     font-style: italic;
 }
 
 .cm-s-codege .cm-operator {
-    color: #d2cfc6;
+    color: #334155;
 }
 
 .cm-s-codege .cm-error {
-    color: #ff9f8f;
+    color: #D84848;
 }
 
 .cm-s-codege .editable-gap {
-    background: #353d20;
+    background: #DCEEFF;
     box-shadow: inset 0 -1px var(--lime);
     color: var(--lime);
 }
@@ -201,22 +201,22 @@
 }
 
 .cm-s-codege .error-line {
-    background: #502b2b;
+    background: #FDE7E7;
 }
 
 .side-panel {
     border-top: 3px solid var(--lime);
 }
 
-.owl-area {
+.mascot-area {
     min-height: 220px;
     display: grid;
     place-items: center;
-    background: #242424;
+    background: #E9F4FE;
     border-bottom: 1px solid var(--line);
 }
 
-.owl-area img {
+.mascot-area img {
     width: min(78%, 230px);
     height: 220px;
     object-fit: contain;
@@ -262,9 +262,9 @@
 }
 
 .check-code:disabled {
-    background: #303030;
+    background: #EEF2F7;
     border-color: var(--line);
-    color: #aaa;
+    color: #98A4B1;
     cursor: not-allowed;
 }
 
@@ -287,10 +287,10 @@
         height: 320px;
         font-size: 14px;
     }
-    .owl-area {
+    .mascot-area {
         min-height: 150px;
     }
-    .owl-area img {
+    .mascot-area img {
         height: 145px;
     }
     .template-condition {
@@ -354,11 +354,11 @@
 .test-row {
     border: 1px solid var(--line);
     min-width: 0;
-    border-left: 3px solid #a9d486;
+    border-left: 3px solid #0A9B82;
 }
 
 .test-row.test-fail {
-    border-left-color: #ff9f8f;
+    border-left-color: #D84848;
 }
 
 .test-row summary {
@@ -371,12 +371,12 @@
 }
 
 .test-row summary strong {
-    color: #a9d486;
+    color: #0A9B82;
     font-weight: 400;
 }
 
 .test-row.test-fail summary strong {
-    color: #ff9f8f;
+    color: #D84848;
 }
 
 .test-detail {
@@ -405,7 +405,7 @@
 }
 
 .test-error {
-    color: #ffb2a5;
+    color: #C53A3A;
     display: grid;
     gap: 6px;
 }
@@ -588,3 +588,26 @@
     margin-top: 10px;
     overflow-wrap: anywhere;
 }
+/* YesCoding: редактор Python, панель мышонка, состояния проверки. */
+.cm-s-codege.CodeMirror { color: #17212F; }
+.cm-s-codege .CodeMirror-gutters { background: #F2F6FB; }
+.cm-s-codege .CodeMirror-selected { background: #DCEEFF; }
+.cm-s-codege .editable-gap { background: #DCEEFF; color: #155DAB; box-shadow: inset 0 -2px #4A90E2; }
+.cm-s-codege .fixed-code { opacity: 1; }
+.cm-s-codege .cm-keyword { font-weight: 600; }
+.cm-s-codege .error-line { background: #FDE7E7; }
+.mascot-area { background: #EAF4FF; }
+.mascot-area img { width: min(80%, 220px); object-fit: contain; }
+.side-panel { border-top-color: var(--blue); }
+.side-label { color: #087C69; }
+.test-row { border-left-color: var(--blue); }
+.test-row summary strong { color: #078F79; }
+.test-row.test-fail summary strong { color: #C53A3A; }
+.success-panel { border-top-color: var(--blue); background: #F3FBF8; }
+.test-value pre,.test-error pre,.hint-list pre { background: #F5F8FC; }
+.hint-list li { border-left-color: var(--violet); }
+.hint-list h3 { color: #A5690E; }
+.hint-button { color: #1762B5; border-color: var(--lime); }
+.hint-button:hover:not(:disabled) { background: var(--lime); color: #fff; }
+.level-label { background: #E6F3FF; color: #1762B5; }
+.check-code:disabled { background: #EEF2F7; color: #98A4B1; border-color: var(--line); }

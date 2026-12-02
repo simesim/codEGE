@@ -1,19 +1,19 @@
-/* Общая дизайн-система: плоские цвета, контраст, типографика. */
+/* YesCoding: фирменная светлая палитра и единая типографика. */
 
 :root {
-    color-scheme: dark;
-    --bg: #191919;
-    --panel: #222222;
-    --line: #484848;
-    --text: #f3f0e8;
-    --muted: #b8b7b1;
-    --lime: #d5f444;
-    --blue: #5145db;
-    --violet: #9c7bfa;
-    --ink: #191919;
-    --sans: Arial, Helvetica, sans-serif;
-    --mono: inter, Menlo, Monaco, Consolas, monospace;
-    --display: 'Arial Black', Arial, Helvetica, sans-serif;
+    color-scheme: light;
+    --bg: #FFFFFF;
+    --panel: #FFFFFF;
+    --line: #DFE5ED;
+    --text: #171E2B;
+    --muted: #69727D;
+    --lime: #4A90E2; /* основной голубой YesCoding */
+    --blue: #1ABC9C; /* бирюзовый YesCoding */
+    --violet: #F5A623; /* оранжевый YesCoding */
+    --ink: #FFFFFF; /* надписи на насыщенных кнопках */
+    --sans: 'Open Sans', 'Segoe UI', Arial, sans-serif;
+    --mono: Consolas, 'Liberation Mono', monospace;
+    --display: 'Nunito', 'Trebuchet MS', Arial, sans-serif;
     --radius: 4px;
 }
 
@@ -282,11 +282,11 @@ nav a:hover,
 }
 
 .mastery-status[data-state="learning"] {
-    color: #b9c2ff;
+    color: var(--lime);
 }
 
 .mastery-status[data-state="consolidating"] {
-    color: #c5afff;
+    color: var(--violet);
 }
 
 .mastery-status[data-state="mastered"] {
@@ -334,6 +334,21 @@ nav a:hover,
 
 .progress-notice {
     font-size: 13px;
-    color: #efc68e;
+    color: #C77706;
     margin-top: 12px;
 }
+/* Доработки под светлый интерфейс YesCoding. */
+.header { background: #fff; }
+.logo { letter-spacing: -.055em; }
+.logo-dot { color: var(--blue); }
+nav a:hover, .text-link:hover, .footer a:hover { color: var(--lime); }
+.countdown { border-color: var(--blue); }
+.countdown strong { color: var(--lime); }
+.button { box-shadow: 0 2px 6px rgba(39, 101, 178, .10); cursor: pointer; }
+.button:hover { background: #2676D5; border-color: #2676D5; color: #fff; }
+.button:focus-visible { outline-color: var(--blue); }
+.retry-button:hover { color: #fff; }
+.mastery-status[data-state="consolidating"] { color: #C77706; }
+.mastery-status[data-state="mastered"] { color: #078F79; }
+.passed-level.is-passed { border-color: var(--blue); color: #078F79; background: #E8F8F3; }
+::selection { background: #D7E9FF; color: #171E2B; }

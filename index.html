@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#191919">
+    <meta name="theme-color" content="#FFFFFF">
     <meta name="description" content="CodEGE — тренажёр шаблонов Python для ЕГЭ по информатике.">
     <title>CodEGE — тренажёр Python</title>
-    <link rel="icon" type="image/png" href="assets/mascot/owl.png">
-    <link rel="apple-touch-icon" href="assets/mascot/owl.png">
+    <link rel="icon" type="image/png" href="assets/mascot/mouse-head.png">
+    <link rel="apple-touch-icon" href="assets/mascot/mouse-head.png">
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/catalog.css">
     <script defer src="js/main.js"></script>
@@ -21,7 +21,7 @@
     <header class="header">
         <div class="container header-inner">
             <a class="logo" href="index.html" aria-label="CodEGE — главная">
-                <img src="assets/mascot/owl.png" alt="" width="38" height="38">
+                <img src="assets/mascot/mouse-head.png" alt="" width="38" height="38">
                 <span>CodEGE<span class="logo-dot">.</span></span>
             </a>
             <nav aria-label="Основная навигация">
@@ -47,9 +47,9 @@
                 <svg class="art-decoration" viewBox="0 0 100 100" fill="none" aria-hidden="true">
           <path d="M50 0 55 37 82 12 65 44 100 50 65 56 82 88 55 64 50 100 44 64 12 88 35 56 0 50 35 44 12 12 44 37Z" fill="currentColor"/>
         </svg>
-                <picture class="owl-picture">
-                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/mascot/owl.png">
-                    <img class="hero-owl" src="assets/mascot/owl-spin.gif" alt="Вращающаяся сова CodEGE" width="362" height="380">
+                <picture class="mascot-picture">
+                    <source media="(prefers-reduced-motion: reduce)" srcset="assets/mascot/mouse-writing.png">
+                    <img class="hero-mascot" src="assets/mascot/mouse-writing.gif" alt="Мышонок YesCoding в синей кепке с карандашом" width="362" height="380">
                 </picture>
             </div>
         </section>
@@ -58,7 +58,6 @@
                 <h2 id="catalog-title">Выбери задание<span>.</span></h2>
                 <p id="catalog-count" aria-live="polite"></p>
             </div>
-            <p>В каждой карточке есть официальное условие и учебные шаблоны Python. <a href="https://fipi.ru/ege/otkrytyy-bank-zadaniy-ege/otkrytyye-varianty-kim-ege">Источник — открытый вариант ФИПИ 2026 года.</a></p>
             <div id="catalog-status" class="load-state" role="status" aria-live="polite">Загружаем задания…</div>
             <div class="task-grid" id="task-grid" aria-busy="true"></div>
             <div class="progress-footer">

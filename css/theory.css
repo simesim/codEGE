@@ -41,7 +41,7 @@
     border: 1px solid var(--line);
     border-left: 4px solid var(--lime);
     padding: 22px;
-    background: #202020;
+    background: #F7F9FC;
     overflow: auto;
     tab-size: 4;
     font: 15px/1.75 var(--mono);
@@ -96,7 +96,7 @@
 .code-shell {
     min-width: 0;
     border: 1px solid var(--line);
-    background: #202020;
+    background: #F7F9FC;
 }
 
 .code-scroll {
@@ -126,11 +126,11 @@ button.code-line {
 }
 
 button.code-line:hover {
-    background: #30332b;
+    background: #EFF6FE;
 }
 
 button.code-line[aria-pressed="true"] {
-    background: #303828;
+    background: #E6F3FF;
     border-left-color: var(--lime);
 }
 
@@ -140,7 +140,7 @@ button.code-line:focus-visible {
 
 .line-number {
     text-align: right;
-    color: #96968e;
+    color: #8A96A4;
     user-select: none;
 }
 
@@ -156,27 +156,27 @@ button.code-line:focus-visible {
 }
 
 .py-keyword {
-    color: #bba5f5;
+    color: #8053BB;
 }
 
 .py-string {
-    color: #d8d897;
+    color: #21816E;
 }
 
 .py-number {
-    color: #f1b788;
+    color: #C77706;
 }
 
 .py-builtin {
-    color: #a5cce9;
+    color: #256AA8;
 }
 
 .py-operator {
-    color: #c4c2b9;
+    color: #334155;
 }
 
 .py-comment {
-    color: #a2a89a;
+    color: #748191;
     font-style: italic;
 }
 
@@ -213,7 +213,7 @@ button.code-line:focus-visible {
     border-left: 0;
     margin: 0 0 18px;
     padding: 10px 12px;
-    background: #191919;
+    background: #F4F7FB;
     color: var(--text);
     font: 13px/1.6 var(--mono);
     white-space: pre;
@@ -363,9 +363,9 @@ button.code-line:focus-visible {
 }
 
 .start-training:disabled {
-    background: #2d2d2d;
+    background: #EEF2F7;
     border-color: var(--line);
-    color: #aaa;
+    color: #98A4B1;
     cursor: not-allowed;
     font-family: var(--sans);
     font-size: 14px;
@@ -453,3 +453,10 @@ button.code-line:focus-visible {
         overflow-wrap: anywhere;
     }
 }
+/* Контрастная светлая область кода; подсветка Python остаётся читаемой. */
+.code-shell,.code-section pre { color: var(--text); }
+.code-line[aria-pressed="true"] .line-number { color: #2676D5; }
+.explanation-head { color: #2676D5; }
+.difficulty-option:has(input:checked) { background: #E6F3FF; color: #1762B5; border-color: var(--lime); }
+.difficulty-option:has(input:checked) small { color: #1762B5; }
+.line-nav button:not(:disabled):hover { background: #E6F3FF; color: #1762B5; }
