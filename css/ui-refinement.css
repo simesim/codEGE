@@ -1,0 +1,366 @@
+/*
+ * CodEGE / YesCoding — редакционная версия интерфейса.
+ * В центре внимания задания, код и результаты. Цвет используется по функции,
+ * а не ради декоративных элементов.
+ * Этот слой оформляет существующий HTML, не меняя логику тренажёра.
+ */
+:root {
+    color-scheme: light;
+    --bg: #f7f7f5;
+    --panel: #ffffff;
+    --line: #dedfdf;
+    --text: #202630;
+    --muted: #65707a;
+    --lime: #4a90e2;
+    --blue: #1abc9c;
+    --violet: #f5a623;
+    --ink: #ffffff;
+    --sans: 'Segoe UI', Arial, sans-serif;
+    --display: 'Arial Rounded MT Bold', 'Trebuchet MS', Arial, sans-serif;
+    --mono: 'Consolas', 'Liberation Mono', monospace;
+    --radius: 3px;
+}
+
+html { scroll-padding-top: 85px; }
+body { background: var(--bg); font-size: 15px; line-height: 1.58; }
+.container { width: min(1120px, calc(100% - 72px)); }
+:focus-visible { outline: 2px solid #347ecb; outline-offset: 3px; }
+::selection { background: #d7e9ff; color: var(--text); }
+
+/* Shared masthead — restrained navigation, no decorative status pills. */
+.header { background: var(--panel); border-bottom: 1px solid #e4e6e8; }
+.header-inner { min-height: 69px; gap: 30px; }
+.logo { font: 800 24px/1 var(--display); letter-spacing: -.045em; gap: 11px; }
+.logo img { width: 35px; height: 35px; }
+.brand-title { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; }
+.brand-title small { font: 600 10px/1.1 var(--sans); color: #64707b; letter-spacing: .025em; }
+.logo-dot { display: none; }
+nav { display: flex; gap: 30px; align-items: center; }
+nav a { font-size: 13px; font-weight: 600; color: #56616b; }
+nav a:hover, .footer a:hover { color: #276db6; }
+.countdown { border-left: 1px solid #cbd9e6; gap: 7px; padding-left: 15px; font: 12px/1.35 var(--sans); }
+.countdown strong { font: 700 20px/1 var(--display); color: #2672bd; }
+
+.button, .retry-button { box-shadow: none; border-radius: var(--radius); }
+.button {
+    padding: 12px 19px;
+    gap: 16px;
+    background: #387ec9;
+    border-color: #387ec9;
+    font: 700 14px/1.35 var(--sans);
+    cursor: pointer;
+    transition: background .12s, border-color .12s;
+}
+.button:hover { background: #2164a7; border-color: #2164a7; color: #fff; }
+.button:disabled { box-shadow: none; }
+.button span { font-size: 17px; }
+.text-link { color: #34495c; font-weight: 600; border-color: #cbd2d8; }
+.text-link:hover { color: #276db6; }
+.footer { background: transparent; margin-top: 68px; }
+.footer-inner { padding-block: 22px; color: #76808a; font-size: 12px; }
+.load-state { background: #fff; padding: 16px 18px; }
+.retry-button { font-weight: 600; color: #276db6; }
+.retry-button:hover { color: #2164a7; background: #f3f7fc; }
+.passed-level { background: #fff; border-color: #e2e4e8; }
+.passed-level.is-passed { background: #f0f9f6; color: #177d6e; border-color: #b6d9cd; }
+.mastery-status[data-state="learning"] { color: #397bb8; }
+.mastery-status[data-state="consolidating"] { color: #a56d1b; }
+.mastery-status[data-state="mastered"] { color: #177d6e; }
+.progress-notice { color: #945f18; }
+
+/* Catalog: an index of exam topics, rather than a dashboard of colored tiles. */
+.hero {
+    grid-template-columns: minmax(0, 1.18fr) minmax(310px, .82fr);
+    align-items: center;
+    padding-block: 58px 62px;
+    gap: clamp(32px, 6vw, 95px);
+}
+.hero-eyebrow {
+    color: #62727f;
+    text-transform: uppercase;
+    font: 700 11px/1.5 var(--sans);
+    letter-spacing: .13em;
+    margin-bottom: 18px;
+}
+.hero h1 {
+    font-family: var(--display);
+    font-size: clamp(45px, 5vw, 72px);
+    font-weight: 800;
+    letter-spacing: -.05em;
+    line-height: 1.05;
+}
+.hero h1 span { color: #377fc9; }
+.hero-description { margin-top: 21px; font-size: 16px; max-width: 430px; line-height: 1.65; }
+.hero-actions { gap: 27px; margin-top: 29px; }
+.hero-actions .button { min-height: 46px; }
+.hero-art {
+    width: 100%;
+    background: #eaf1f7;
+    aspect-ratio: 1.07;
+    border: 1px solid #e1e8ed;
+    clip-path: none;
+    position: relative;
+    overflow: hidden;
+    border-radius: 2px;
+}
+.hero-art::before, .hero-art::after, .art-decoration { display: none !important; content: none !important; }
+.mascot-picture { width: 78%; max-width: 330px; z-index: 1; align-self: end; }
+.hero-mascot { aspect-ratio: 1; object-fit: contain; }
+.hero-art-caption {
+    position: absolute;
+    z-index: 2;
+    bottom: 14px;
+    left: 17px;
+    font: 600 12px/1.3 var(--sans);
+    color: #486079;
+}
+.catalog, .how { border-color: #d7dde2; padding-top: 26px; }
+.section-heading { margin-bottom: 19px; align-items: baseline; }
+h2, .section-heading h2 {
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: clamp(28px, 3.2vw, 38px);
+    line-height: 1.15;
+    letter-spacing: -.038em;
+}
+.section-heading > p { font: 12px/1.4 var(--sans); color: #78838b; }
+.task-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 16px; }
+.task-card { box-shadow: none !important; border: 1px solid #dfe3e5; border-radius: 2px; background: #fff; }
+.task-card:hover, .task-card[open] { border-color: #b6cadd; box-shadow: none !important; }
+.task-card summary {
+    min-height: 81px;
+    grid-template-columns: 49px minmax(0,1fr) 17px;
+    gap: 15px;
+    padding: 10px 18px 10px 14px;
+}
+.task-number,
+.task-card-blue .task-number,
+.task-card:not(.task-card-blue) .task-number {
+    display: flex; align-items: center; justify-content: center;
+    font: 700 23px/1 var(--display);
+    background: transparent;
+    color: #377bbf;
+    border-right: 1px solid #dce5ed;
+    clip-path: none;
+    letter-spacing: -.03em;
+    align-self: center;
+    height: 45px;
+}
+.task-copy h3 { font: 700 16px/1.28 var(--sans); letter-spacing: -.012em; }
+.task-copy p { margin-top: 5px; font: 12px/1.3 var(--sans); color: #7a858e; }
+.expand-icon { width: 15px; height: 15px; }
+.expand-icon::before, .expand-icon::after { top: 7px; left: 2px; width: 12px; height: 1.5px; }
+.template-list { padding: 0 16px 8px; border-top: 1px solid #e8ebee; }
+.template-item { padding: 0; border-top: none; border-bottom: 1px solid #ebedef; }
+.template-item:last-child { border-bottom: 0; }
+.template-link { min-height: 48px; padding-block: 12px 5px; align-items: baseline; }
+.template-link h4 { font: 600 13px/1.45 var(--sans); }
+.template-link:hover { color: #266bae; }
+.template-arrow { font-size: 16px; color: #7d8b98; }
+.template-kind,
+.template-kind-code,
+.template-kind-algorithm {
+    background: none;
+    border: 0;
+    color: #6a7680;
+    padding: 0;
+    border-radius: 0;
+    margin: 0;
+    font: 600 11px/1.3 var(--sans);
+    white-space: nowrap;
+    letter-spacing: 0;
+}
+.template-kind-algorithm { color: #197e6d; }
+.template-kind-code { color: #377bbf; }
+.template-item .template-progress { padding-block: 0 10px; }
+.progress-footer { margin-top: 15px; }
+.progress-footer p { font-size: 12px; }
+.how { margin-top: 50px; }
+.steps { display: block; border: 0; border-top: 1px solid #e1e5e8; }
+.step, .step + .step {
+    display: grid;
+    grid-template-columns: 62px minmax(160px,.55fr) minmax(0,1fr);
+    align-items: baseline;
+    column-gap: 22px;
+    padding: 17px 0;
+    border: none;
+    border-bottom: 1px solid #e1e5e8;
+}
+.step-number, .step:nth-child(2) .step-number, .step:nth-child(3) .step-number {
+    font: 700 15px/1.4 var(--mono);
+    color: #397bb8;
+    margin: 0;
+}
+.step h3 { font: 700 18px/1.35 var(--sans); letter-spacing: -.015em; }
+.step p { font-size: 14px; margin: 0; max-width: 60ch; color: #65707a; }
+.levels-panel { border-top: 0; padding-top: 24px; }
+.levels-panel h3 { font-size: 16px; letter-spacing: 0; }
+.level-strip { gap: 0; border: 1px solid #dfe3e5; background: #fff; }
+.level-strip span { background: none !important; border: 0 !important; border-left: 1px solid #e7e9eb !important; color: #617282 !important; padding: 10px 14px; }
+.level-strip span:first-child { border-left: none !important; }
+.level-strip span:last-child { color: #256daa !important; font-weight: 800; }
+
+/* Theory: clear text-first layout and a readable interactive explanation. */
+.template-page { padding-block: 30px 12px; }
+.task-label { color: #397bb8; font: 700 12px/1.5 var(--sans); margin: 27px 0 10px; }
+.template-page h1, .trainer-page h1 {
+    font: 800 clamp(30px, 3.6vw, 49px)/1.14 var(--display);
+    letter-spacing: -.035em;
+    max-width: 870px;
+}
+.template-condition { font-size: 16px; line-height: 1.65; margin-top: 14px; }
+.code-section { margin-top: 32px; }
+.code-section h2, .difficulty-section h2 { font: 700 22px/1.25 var(--display); letter-spacing: -.02em; }
+.code-section pre, .code-shell { background: #f4f6f7; border-color: #dfe4e7; }
+.code-section pre { border-left: 2px solid #b5cddd; }
+.section-help { font-size: 13px; }
+.theory-grid { grid-template-columns: minmax(0, 1.65fr) minmax(270px,.9fr); gap: 12px; }
+.code-line { font-size: 13px; }
+button.code-line:hover { background: #eaf0f5; }
+button.code-line[aria-pressed="true"] { background: #e6eff9; border-left-color: #4a90e2; }
+.explanation { border: 1px solid #dfe4e7; background: #fff; }
+.explanation-head { border-bottom: 1px solid #e5e8eb; color: #526273; font: 700 12px/1.4 var(--sans); }
+.explanation-body { padding: 16px 18px; }
+.code-section .selected-code { background: #f4f6f7; color: var(--text); }
+.line-nav button:not(:disabled):hover { background: #edf3fa; color: #276db6; }
+.difficulty-section { margin-top: 36px; }
+.recommendation { color: #52779a; }
+.difficulty-grid { gap: 7px; }
+.difficulty-option { min-height: 82px; padding: 11px 13px; border-radius: 2px; }
+.difficulty-value { font: 800 clamp(22px, 2.8vw, 31px)/1 var(--display); letter-spacing: -.035em; }
+.difficulty-option:has(input:checked) { background: #e8f1fa; color: #256eaf; border-color: #5b97cd; }
+.difficulty-option:has(input:checked) small { color: #3d729d; }
+.difficulty-option.is-recommended:not(:has(input:checked)) { border-color: #bad1e4; }
+.difficulty-option .difficulty-passed { color: #14816c; }
+.difficulty-option:has(input:checked) .difficulty-passed { color: #14816c; }
+
+/* Non-Python lessons are documents, not a row of floating cards. */
+.algorithm-panel { max-width: 870px; margin: 32px 0 54px; }
+.algorithm-intro { background: #edf4f9; border: 1px solid #d9e5ed; border-radius: 2px; padding: 22px 26px; }
+.algorithm-intro h2 { font-size: 24px; line-height: 1.2; }
+.algorithm-tag { color: #42749d; letter-spacing: .04em; font-weight: 700; }
+.algorithm-steps { gap: 0; border-top: 1px solid #dfe3e7; margin-top: 22px; }
+.algorithm-steps li {
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid #dfe3e7;
+    border-radius: 0;
+    padding: 19px 10px 19px 68px;
+}
+.algorithm-steps li:before {
+    color: #397bb8;
+    background: none;
+    font: 700 17px/1.3 var(--mono);
+    width: 34px;
+    height: 34px;
+    left: 12px;
+    top: 17px;
+    border-radius: 0;
+    content: counter(alg, decimal-leading-zero);
+}
+.algorithm-example, .algorithm-mistakes {
+    background: #fff;
+    border: 1px solid #e0e4e5;
+    border-left: 3px solid #1abc9c;
+    border-radius: 2px;
+    padding: 22px 24px;
+    margin: 20px 0;
+}
+.algorithm-mistakes { border-left-color: #e4a247; }
+.algorithm-example h3 { color: #1c786b; }
+.algorithm-mistakes h3 { color: #9f6b25; }
+
+/* Trainer: a conventional code editor; mascot supports feedback, not decoration. */
+.trainer-page { padding-block: 28px 10px; }
+.trainer-title-row { margin-top: 26px; }
+.trainer-page h1 { margin-top: 8px; }
+.level-label { padding: 7px 10px; background: #e6eff9; color: #236aa9; font: 700 15px/1.3 var(--sans); }
+.workspace { gap: 12px; margin-top: 24px; grid-template-columns: minmax(0, 2.1fr) minmax(245px, .9fr); }
+.editor-panel, .side-panel, .console { background: #fff; border-color: #dfe3e6; }
+.editor-bar, .console-head { background: #fafbfc; }
+.file-dot { background: #568fc6; width: 6px; height: 6px; border-radius: 50%; }
+.tools button { background: #fff; border-color: #e0e4e7; border-radius: 2px; }
+.tools button:not(:disabled):hover { color: #276db6; border-color: #86b6df; }
+.cm-s-codege.CodeMirror { background: #f5f6f7; color: var(--text); }
+.cm-s-codege .CodeMirror-gutters { background: #f1f3f4; border-color: #dde1e4; }
+.cm-s-codege .editable-gap { background: #e0ecf9; box-shadow: inset 0 -2px #4a90e2; color: #1b65a3; }
+.cm-s-codege .CodeMirror-selected { background: #dcebf9; }
+.side-panel { border-top: 1px solid #dfe3e6; }
+.mascot-area { background: #f1f4f5; border-color: #e1e5e6; min-height: 175px; }
+.mascot-area img { width: min(72%, 195px); height: 175px; }
+.side-copy { padding: 18px; }
+.side-label { color: #4b788f; font: 700 11px/1.4 var(--sans); }
+.side-copy h2 { font: 700 20px/1.25 var(--display); letter-spacing: -.025em; }
+.side-copy p:last-child { font-size: 13px; }
+.hint-panel { padding: 17px; }
+.hint-panel > h2 { font: 700 19px/1.25 var(--display); letter-spacing: -.02em; }
+.hint-list { gap: 11px; }
+.hint-list li { border-left-color: #deb479; }
+.hint-list h3 { color: #9e6c28; }
+.hint-button { color: #276db6; border: 1px solid #8eb6da; background: #fff; }
+.hint-button:hover:not(:disabled) { background: #e8f2fb; color: #276db6; }
+.console-head h2 { font: 700 14px/1.4 var(--sans); }
+.console-body { font-size: 12px; }
+.python-status { color: #438175; }
+.test-row { border-left: 2px solid #1b9a7f; }
+.test-row.test-fail { border-left-color: #ca5656; }
+.test-value pre, .test-error pre, .hint-list pre { background: #f4f6f7; }
+.success-panel { background: #fff; border: 1px solid #dfe3e7; border-left: 3px solid #1abc9c; border-radius: 2px; padding: 24px; }
+.success-panel h2 { font: 800 clamp(25px, 3vw, 38px)/1.15 var(--display); }
+.result-link { border-color: #dce0e3; }
+.result-link:hover { color: #256eaf; border-color: #8ab3d7; }
+
+/* Smaller viewports. Keep actual controls visible and operable. */
+@media (max-width: 980px) {
+    .container { width: min(100% - 48px, 1120px); }
+    .hero { grid-template-columns: minmax(0,1fr) minmax(260px,.78fr); gap: 30px; }
+    .hero h1 { font-size: clamp(43px, 5vw, 59px); }
+    .task-card summary { grid-template-columns: 42px minmax(0,1fr) 14px; gap: 10px; padding-inline: 9px 11px; }
+    .task-number { font-size: 22px; }
+}
+@media (max-width: 760px) {
+    .container { width: calc(100% - 34px); }
+    .header-inner { padding-block: 10px; min-height: 0; gap: 11px; }
+    .logo { font-size: 21px; }
+    .logo img { width: 32px; height: 32px; }
+    .brand-title small { font-size: 9px; }
+    nav { width: 100%; order: 3; gap: 20px; border-top: 1px solid #edf0f1; padding-top: 9px; }
+    nav a { font-size: 12px; }
+    .countdown { padding-left: 10px; }
+    .countdown strong { font-size: 18px; }
+    .hero { grid-template-columns: 1fr; gap: 23px; padding-block: 35px 36px; }
+    .hero h1 { font-size: clamp(44px, 10.7vw, 64px); }
+    .hero-description { font-size: 15px; max-width: 40ch; }
+    .hero-art { aspect-ratio: 1.8; max-width: 520px; }
+    .mascot-picture { width: min(56%, 250px); }
+    .hero-art-caption { font-size: 11px; }
+    .task-grid { grid-template-columns: 1fr; gap: 8px; }
+    .task-card summary { min-height: 74px; grid-template-columns: 43px minmax(0,1fr) 14px; padding: 9px 13px; }
+    .task-copy h3 { font-size: 15px; }
+    .section-heading h2 { font-size: 30px; }
+    .step, .step + .step { grid-template-columns: 42px 1fr; column-gap: 15px; row-gap: 5px; }
+    .step p { grid-column: 2; }
+    .levels-panel { align-items: flex-start; gap: 15px; }
+    .level-strip { max-width: 100%; }
+    .level-strip span { padding: 9px 12px; }
+    .template-page h1, .trainer-page h1 { font-size: clamp(30px, 7vw, 41px); }
+    .theory-grid, .workspace { grid-template-columns: 1fr; }
+    .mascot-area { min-height: 145px; }
+    .mascot-area img { height: 145px; }
+    .difficulty-grid { gap: 5px; }
+    .difficulty-option { padding: 10px 6px; min-height: 75px; }
+    .difficulty-value { font-size: clamp(20px, 5vw, 28px); }
+    .code-line { font-size: 12px; }
+}
+@media (max-width: 390px) {
+    .container { width: calc(100% - 28px); }
+    .hero-art { aspect-ratio: 1.65; }
+    .hero-actions { gap: 16px; }
+    .countdown { gap: 4px; font-size: 10px; }
+    .countdown strong { font-size: 17px; }
+    .task-card summary { grid-template-columns: 39px minmax(0,1fr) 14px; }
+    .task-copy h3 { font-size: 14px; }
+    .template-link { flex-wrap: wrap; gap: 8px; }
+    .template-link h4 { flex: 1 1 140px; }
+    .level-strip span { padding: 8px 9px; }
+}

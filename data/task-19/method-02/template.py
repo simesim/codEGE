@@ -1,10 +1,11 @@
-def win(a, b, turns):
-    if a + b >= goal:
-        return turns % 2 == 0
-    if turns == 0:
-        return False
-    moves = [(a+4, b), (a, b+4), (3*a, b), (a, 3*b)]
-    results = [win(x, y, turns-1) for x, y in moves]
-    return any(results)
-starts = [s for s in range(1, goal-11) if win(11, s, 2)]
-print(min(starts))
+def moves(a, b):
+    return [(a+1,b),(a,b+1),(a*2,b),(a,b*2)]
+def won(a, b):
+    return a + b >= target
+answer = []
+for second in range(1, max_second + 1):
+    starts = moves(first, second)
+    bad = [position for position in starts if not won(*position)]
+    if bad and all(any(won(*nxt) for nxt in moves(*pos)) for pos in bad):
+        answer.append(second)
+print(*answer)

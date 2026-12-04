@@ -1,7 +1,8 @@
-best = 0
-for block in text.split('X'):
-    left = block.find('A')
-    right = block.rfind('B')
-    if 0 <= left < right:
-        best = max(best, right - left + 1)
-print(best)
+first_start = -1
+answer = 0
+for i, char in enumerate(text):
+    if char == start_symbol and first_start < 0:
+        first_start = i
+    if char == finish_symbol and first_start >= 0:
+        answer = max(answer, i - first_start + 1)
+print(answer)

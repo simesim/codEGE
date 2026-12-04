@@ -1,11 +1,11 @@
 from itertools import product
-length = 1
-answer = ''
-while not answer:
-    for bits in product('01', repeat=length):
+result = '-'
+for size in range(1, max_bits + 1):
+    for bits in product('01', repeat=size):
         word = ''.join(bits)
-        if all(not word.startswith(c) and not c.startswith(word) for c in codes):
-            answer = word
+        if all(not word.startswith(other) and not other.startswith(word) for other in existing):
+            result = word
             break
-    length += 1
-print(answer)
+    if result != '-':
+        break
+print(result)

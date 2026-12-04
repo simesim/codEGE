@@ -1,5 +1,7 @@
-for x in '0123456789ABCDEF':
-    value = int('A' + x + 'B', 16)
-    if value % divisor == 0:
-        print(value // divisor)
-        break
+def value_with_digit(x):
+    value = 0
+    for symbol in representation.replace('x', str(x)):
+        value = value * base + int(symbol)
+    return value
+answer = [x for x in range(min(base, 10)) if value_with_digit(x) % divisor == 0]
+print(*answer)

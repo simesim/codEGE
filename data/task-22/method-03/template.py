@@ -1,9 +1,17 @@
-current = best = 0
-for t in range(min(a for a,b in intervals), max(b for a,b in intervals)):
-    active = sum(a <= t < b for a,b in intervals)
-    if active == k:
-        current += 1
-        best = max(best, current)
+finished = {}
+intervals = []
+for key, duration, deps in processes:
+    begin = max((finished[x] for x in deps), default=0)
+    end = begin + duration
+    finished[key] = end
+    intervals.append((begin, end))
+intervals.sort()
+longest = 0
+start = end = 0
+for left, right in intervals:
+    if left > end:
+        longest = max(longest, end - start)
+        start, end = left, right
     else:
-        current = 0
-print(best)
+        end = max(end, right)
+print(max(longest, end - start))

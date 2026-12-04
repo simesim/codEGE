@@ -1,7 +1,9 @@
+from functools import cache
+@cache
 def paths(a, b):
-    counts = {a: 1}
-    for x in range(a, b):
-        for y in (x + 1, 2 * x):
-            counts[y] = counts.get(y, 0) + counts.get(x, 0)
-    return counts.get(b, 0)
-print(paths(start, via) * paths(via, finish))
+    if a == b:
+        return 1
+    if a > b or a in forbidden:
+        return 0
+    return paths(a + 1, b) + paths(a * 2, b)
+print(paths(start, required) * paths(required, finish) if required not in forbidden else 0)

@@ -1,12 +1,22 @@
-def run(length):
-    tape = ['1'] * length
-    state = 'A'
-    for head in range(length):
-        if state == 'A':
-            tape[head] = '0'
-            state = 'B'
-        else:
-            state = 'A'
-    return ''.join(tape)
-print(run(n))
-print(next(size for size in range(1, 2 * k + 2) if run(size).count('1') == k))
+def run(tape):
+    cells = {i: value for i, value in enumerate(tape)}
+    head = 0
+    state = 'q0'
+    for _ in range(max_steps):
+        if state == 'stop':
+            break
+        symbol = cells.get(head, '_')
+        key = state + ':' + symbol
+        if key not in rules:
+            break
+        write, shift, state = rules[key]
+        cells[head] = write
+        head += shift
+    return ''.join(cells.get(i, '_') for i in range(len(tape)))
+for amount in range(1, max_ones + 1):
+    tape = '1' * amount + '_'
+    if run(tape).count('1') == target_ones:
+        print(amount)
+        break
+else:
+    print(-1)

@@ -1,3 +1,4 @@
-bits = (alphabet - 1).bit_length()
-size = (bits * length + 7) // 8
-print(extra // size)
+from math import ceil, log2
+bits = max(1, ceil(log2(alphabet)))
+bytes_one = (length * bits + 7) // 8 + extra_bytes
+print(total_bytes // bytes_one)

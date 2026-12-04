@@ -1,4 +1,12 @@
-f, g = 1, 2
-for i in range(1, n + 1):
-    f, g = g + i, 2 * f
-print(f, g)
+from functools import cache
+@cache
+def F(n):
+    if n <= 1:
+        return 1
+    return F(n - 1) + G(n - 2)
+@cache
+def G(n):
+    if n <= 1:
+        return 2
+    return G(n - 1) + F(n - 2)
+print(F(n), G(n))

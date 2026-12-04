@@ -1,3 +1,4 @@
+from statistics import median
 particles = []
 for line in open('27.txt'):
     m, vx, vy = map(float, line.split())
@@ -10,5 +11,5 @@ for energy in particles[1:]:
         groups.append([energy])
     else:
         groups[-1].append(energy)
-centers = [group[len(group) // 2] for group in groups]
+centers = [median(group) for group in groups]
 print(len(groups), int(max(centers)))

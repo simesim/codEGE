@@ -1,3 +1,5 @@
 import re
-words = re.findall(r'\w+', text.casefold())
-print(words.count(word.casefold()))
+flags = re.IGNORECASE if ignore_case else 0
+pattern = r'(?<!\w)' + re.escape(word) + r'(?!\w)'
+answer = len(re.findall(pattern, text, flags))
+print(answer)

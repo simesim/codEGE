@@ -1,8 +1,12 @@
-from math import isqrt
-for n in range(low, high + 1):
-    divisors = set()
-    for d in range(2, isqrt(n) + 1):
-        if n % d == 0:
-            divisors.update((d, n // d))
-    if len(divisors) == 2:
-        print(n, max(divisors))
+def divisors(number):
+    found = []
+    for d in range(2, int(number**0.5) + 1):
+        if number % d == 0:
+            found.append(d)
+            if number // d != d:
+                found.append(number // d)
+    return sorted(found)
+for number in range(left, right + 1):
+    ds = divisors(number)
+    if len(ds) >= min_count:
+        print(number, min(ds), max(ds))

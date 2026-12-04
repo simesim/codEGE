@@ -1,6 +1,7 @@
 from ipaddress import ip_network
-for prefix in range(32, -1, -1):
-    net = ip_network(f'{host}/{prefix}', strict=False)
-    if str(net.network_address) == network:
-        print(prefix)
-        break
+answer = []
+for prefix in range(33):
+    network = ip_network(address + '/' + str(prefix), strict=False)
+    if str(network.network_address) == required_network:
+        answer.append(prefix)
+print(*answer)

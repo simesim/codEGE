@@ -1,6 +1,4 @@
-from itertools import product, permutations
-count = 0
-for index, word in enumerate(permutations(alphabet, n), 1):
-    if word[0] != alphabet[0]:
-        count += 1
-print(count)
+from itertools import permutations
+words = set(permutations(letters))
+answer = sum(1 for word in words if word[0] != banned and word[-1] == last)
+print(answer)

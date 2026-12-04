@@ -1,6 +1,7 @@
 from itertools import product
-numbers = []
-for index, word in enumerate(product(alphabet, repeat=n), 1):
-    if word[0] == start and word[-1] == end:
-        numbers.append(index)
-print(numbers[0], numbers[-1])
+valid = []
+for letters in product(sorted(alphabet), repeat=length):
+    word = ''.join(letters)
+    if word[position] == required_letter and word.count(required_letter) == count:
+        valid.append(word)
+print(valid[0], valid[-1]) if valid else print('-')

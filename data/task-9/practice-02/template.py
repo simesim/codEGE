@@ -1,5 +1,7 @@
-count = 0
+from collections import Counter
+answer = 0
 for row in rows:
-    if sorted(row.count(x) for x in set(row)) == [1] * (len(row) - 2) + [2]:
-        count += 1
-print(count)
+    frequencies = Counter(row)
+    if max(frequencies.values()) == repeats and len(frequencies) == unique_count:
+        answer += 1
+print(answer)

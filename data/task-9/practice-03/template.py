@@ -1,5 +1,8 @@
 count = 0
 for row in rows:
-    if sum(x for x in row if row.count(x) > 1) > sum(x for x in row if row.count(x) == 1):
+    ordered = sorted(row)
+    small = sum(ordered[:group_size])
+    large = sum(ordered[-group_size:])
+    if large > factor * small:
         count += 1
 print(count)

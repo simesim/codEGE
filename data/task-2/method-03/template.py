@@ -1,8 +1,13 @@
 from itertools import permutations
-for order in permutations('xyz'):
-    for a, b, c, result in rows:
-        values = dict(zip(order, (a, b, c)))
-        if (values['x'] and (values['y'] or not values['z'])) != result:
-            break
-    else:
-        print(''.join(order))
+names = 'xyz'
+answers = []
+for order in permutations(names):
+    valid = True
+    for row in rows:
+        data = dict(zip(order, row[:3]))
+        x, y, z = data['x'], data['y'], data['z']
+        if int((not x or y) and z) != row[3]:
+            valid = False
+    if valid:
+        answers.append(''.join(order))
+print(' '.join(sorted(answers)) if answers else '-')

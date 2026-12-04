@@ -14,5 +14,5 @@ for script in ('validate.py', 'test-validator.py', 'test-python-runner.py'):
     subprocess.run([sys.executable, '-B', '-X', 'utf8', str(root/'tools'/script)], cwd=root, check=True)
 for script in ('test-generator.mjs','test-hints.mjs','test-checker.mjs','test-progress.mjs'):
     print(f'\n--- tools/{script}', flush=True)
-    subprocess.run([node, '--experimental-default-type=module', str(root/'tools'/script)], cwd=root, check=True)
+    subprocess.run([node, str(root/'tools'/script)], cwd=root, check=True)
 print('\nOK: Все локальные автотесты пройдены. Реальный Pyodide и GitHub Pages проверяются в браузере отдельно.')

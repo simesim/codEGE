@@ -1,5 +1,5 @@
 total = 0
-for district, amount in rows:
-    if district == target:
-        total += amount
+for row in records:
+    if row['category'] == needed and row['price'] >= minimum:
+        total += row['price'] * row['count']
 print(total)

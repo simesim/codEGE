@@ -1,10 +1,16 @@
-def win(a, b, turns):
-    if a + b >= goal:
-        return turns % 2 == 0
-    if turns == 0:
-        return False
-    moves = [(a+4, b), (a, b+4), (3*a, b), (a, 3*b)]
-    results = [win(x, y, turns-1) for x, y in moves]
-    return any(results) if turns % 2 else all(results)
-starts = [s for s in range(1, goal-11) if win(11, s, 3) and not win(11, s, 1)]
-print(*starts[:2])
+def moves(a, b):
+    return [(a+1,b),(a,b+1),(a*2,b),(a,b*2)]
+def win(a, b):
+    return a + b >= target
+def win_in_one(position):
+    return any(win(*next_position) for next_position in moves(*position))
+def can_force_second(a, b):
+    for state in moves(a, b):
+        if win(*state):
+            continue
+        answers = moves(*state)
+        if all(not win(*reply) and win_in_one(reply) for reply in answers):
+            return True
+    return False
+found = [b for b in range(1, limit + 1) if can_force_second(first, b)]
+print(*found[:2])

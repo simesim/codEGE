@@ -1,2 +1,5 @@
-selected = [x for x in values if x < 0 and abs(x) % 10 == 7]
-print(len(selected), min(selected))
+selected = []
+for value in numbers:
+    if value % divisor == remainder and value > threshold:
+        selected.append(value)
+print(len(selected), min(selected) if selected else 0)

@@ -1,10 +1,12 @@
-def win(a, b, turns):
-    if a + b >= goal:
-        return turns % 2 == 0
-    if turns == 0:
+from functools import cache
+@cache
+def guaranteed(a, b, step):
+    if a + b >= target:
+        return step in (2, 4)
+    if step == 4:
         return False
-    moves = [(a+4, b), (a, b+4), (3*a, b), (a, 3*b)]
-    results = [win(x, y, turns-1) for x, y in moves]
-    return any(results) if turns % 2 else all(results)
-starts = [s for s in range(1, goal-11) if win(11, s, 4) and not win(11, s, 2)]
-print(min(starts))
+    positions = [(a+1,b),(a,b+1),(a*2,b),(a,b*2)]
+    checks = [guaranteed(x,y,step+1) for x,y in positions]
+    return all(checks) if step % 2 == 0 else any(checks)
+answers = [b for b in range(1, limit + 1) if guaranteed(first,b,0)]
+print(*answers[:2])

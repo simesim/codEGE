@@ -1,4 +1,9 @@
-start = max(2, max(map(int, digits)) + 1)
-for base in range(start, 37):
-    if int(digits, base) == value:
-        print(base)
+answer = []
+for base in range(low, high + 1):
+    if all(int(symbol) < base for symbol in digits):
+        number = 0
+        for symbol in digits:
+            number = number * base + int(symbol)
+        if number == target:
+            answer.append(base)
+print(*answer)

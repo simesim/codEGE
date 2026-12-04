@@ -11,6 +11,12 @@
           "title": "Как сопоставлять граф и таблицу",
           "path": "task-01/roads",
           "mode": "algorithm"
+        },
+        {
+          "id": "01-01",
+          "title": "Сопоставление графа и таблицы",
+          "path": "task-1/practice-01",
+          "mode": "code"
         }
       ]
     },
@@ -20,8 +26,26 @@
       "templates": [
         {
           "id": "02-01",
-          "title": "Строки таблицы истинности",
+          "title": "Подсчёт подходящих наборов",
           "path": "task-02/truth-table",
+          "mode": "code"
+        },
+        {
+          "id": "02-01-practice",
+          "title": "Вывод строк с заданным значением функции",
+          "path": "task-2/practice-01",
+          "mode": "code"
+        },
+        {
+          "id": "02-02",
+          "title": "Перестановка столбцов и пропуски",
+          "path": "task-2/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "02-03",
+          "title": "Порядок столбцов без пропусков",
+          "path": "task-2/method-03",
           "mode": "code"
         }
       ]
@@ -41,6 +65,18 @@
           "title": "Связи между таблицами",
           "path": "task-03/database",
           "mode": "algorithm"
+        },
+        {
+          "id": "03-01-practice",
+          "title": "Связь таблиц и группировка",
+          "path": "task-3/practice-01",
+          "mode": "code"
+        },
+        {
+          "id": "03-02",
+          "title": "Фильтр одной таблицы",
+          "path": "task-3/method-02",
+          "mode": "code"
         }
       ]
     },
@@ -53,6 +89,12 @@
           "title": "Префиксные коды и условие Фано",
           "path": "task-04/fano",
           "mode": "algorithm"
+        },
+        {
+          "id": "04-01",
+          "title": "Условие Фано",
+          "path": "task-4/practice-01",
+          "mode": "code"
         }
       ]
     },
@@ -64,6 +106,30 @@
           "id": "05-01",
           "title": "Дописывание битов",
           "path": "task-05/binary-transform",
+          "mode": "code"
+        },
+        {
+          "id": "05-01-practice",
+          "title": "Преобразование двоичной записи",
+          "path": "task-5/practice-01",
+          "mode": "code"
+        },
+        {
+          "id": "05-02",
+          "title": "Минимальный исходный аргумент",
+          "path": "task-5/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "05-03",
+          "title": "Максимальный результат",
+          "path": "task-5/practice-03",
+          "mode": "code"
+        },
+        {
+          "id": "05-04",
+          "title": "Замена цифры по остатку",
+          "path": "task-5/method-04",
           "mode": "code"
         }
       ]
@@ -83,6 +149,30 @@
           "title": "Точки внутри рисунка Черепахи",
           "path": "task-06/turtle-points",
           "mode": "algorithm"
+        },
+        {
+          "id": "06-01-practice",
+          "title": "Точки и граница",
+          "path": "task-6/practice-01",
+          "mode": "code"
+        },
+        {
+          "id": "06-02",
+          "title": "Площадь и периметр",
+          "path": "task-6/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "06-03",
+          "title": "Пересечение и объединение",
+          "path": "task-6/practice-03",
+          "mode": "code"
+        },
+        {
+          "id": "06-04",
+          "title": "Разность фигур",
+          "path": "task-6/method-04",
+          "mode": "code"
         }
       ]
     },
@@ -95,6 +185,18 @@
           "title": "Объём изображения и звука",
           "path": "task-07/media",
           "mode": "algorithm"
+        },
+        {
+          "id": "07-01",
+          "title": "Размер растрового изображения",
+          "path": "task-7/practice-01",
+          "mode": "code"
+        },
+        {
+          "id": "07-02",
+          "title": "Звук и передача данных",
+          "path": "task-7/practice-02",
+          "mode": "code"
         }
       ]
     },
@@ -106,6 +208,36 @@
           "id": "08-01",
           "title": "Перебор слов по условию",
           "path": "task-08/word-combo",
+          "mode": "code"
+        },
+        {
+          "id": "08-01-practice",
+          "title": "Слова с повторами",
+          "path": "task-8/practice-01",
+          "mode": "code"
+        },
+        {
+          "id": "08-02",
+          "title": "Перестановки",
+          "path": "task-8/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "08-03",
+          "title": "Числа с ограничениями",
+          "path": "task-8/practice-03",
+          "mode": "code"
+        },
+        {
+          "id": "08-04",
+          "title": "Номер слова",
+          "path": "task-8/practice-04",
+          "mode": "code"
+        },
+        {
+          "id": "08-05",
+          "title": "Первое и последнее слово с условием на позицию",
+          "path": "task-8/method-05",
           "mode": "code"
         }
       ]
@@ -125,6 +257,30 @@
           "title": "Решение через электронную таблицу",
           "path": "task-09/table-formulas",
           "mode": "algorithm"
+        },
+        {
+          "id": "09-01-practice",
+          "title": "Сравнение чисел строки",
+          "path": "task-9/practice-01",
+          "mode": "code"
+        },
+        {
+          "id": "09-02",
+          "title": "Повторяющиеся значения",
+          "path": "task-9/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "09-03",
+          "title": "Суммы групп",
+          "path": "task-9/practice-03",
+          "mode": "code"
+        },
+        {
+          "id": "09-04",
+          "title": "Строки и столбцы",
+          "path": "task-9/practice-04",
+          "mode": "code"
         }
       ]
     },
@@ -137,6 +293,12 @@
           "title": "Поиск информации в документе",
           "path": "task-10/text-search",
           "mode": "algorithm"
+        },
+        {
+          "id": "10-01",
+          "title": "Поиск целого слова",
+          "path": "task-10/practice-01",
+          "mode": "code"
         }
       ]
     },
@@ -149,6 +311,36 @@
           "title": "Информационный объём записи",
           "path": "task-11/encoding",
           "mode": "algorithm"
+        },
+        {
+          "id": "11-01",
+          "title": "Объём и дополнительные поля",
+          "path": "task-11/practice-01",
+          "mode": "code"
+        },
+        {
+          "id": "11-02",
+          "title": "Восстановление длины",
+          "path": "task-11/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "11-03",
+          "title": "Количество записей",
+          "path": "task-11/practice-03",
+          "mode": "code"
+        },
+        {
+          "id": "11-04",
+          "title": "Восстановление алфавита",
+          "path": "task-11/practice-04",
+          "mode": "code"
+        },
+        {
+          "id": "11-05",
+          "title": "Минимальный алфавит и отдельное округление",
+          "path": "task-11/method-05",
+          "mode": "code"
         }
       ]
     },
@@ -160,6 +352,18 @@
           "id": "12-01",
           "title": "Редактор строк: замены",
           "path": "task-12/string-executor",
+          "mode": "code"
+        },
+        {
+          "id": "12-01-practice",
+          "title": "Редактор и поиск входа",
+          "path": "task-12/practice-01",
+          "mode": "code"
+        },
+        {
+          "id": "12-02",
+          "title": "Машина Тьюринга и подбор входа",
+          "path": "task-12/practice-02",
           "mode": "code"
         }
       ]
@@ -178,6 +382,24 @@
           "title": "Маска сети вручную",
           "path": "task-13/subnet-method",
           "mode": "algorithm"
+        },
+        {
+          "id": "13-02",
+          "title": "Границы сети",
+          "path": "task-13/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "13-03",
+          "title": "Восстановление маски",
+          "path": "task-13/method-03",
+          "mode": "code"
+        },
+        {
+          "id": "13-04",
+          "title": "Число доступных узлов",
+          "path": "task-13/method-04",
+          "mode": "code"
         }
       ]
     },
@@ -189,6 +411,24 @@
           "id": "14-01",
           "title": "Нули в системе счисления",
           "path": "task-14/base-zeros",
+          "mode": "code"
+        },
+        {
+          "id": "14-01-practice",
+          "title": "Нули в троичной записи",
+          "path": "task-14/base-three",
+          "mode": "code"
+        },
+        {
+          "id": "14-02",
+          "title": "Поиск неизвестной цифры",
+          "path": "task-14/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "14-03",
+          "title": "Неизвестное основание",
+          "path": "task-14/method-03",
           "mode": "code"
         }
       ]
@@ -202,6 +442,30 @@
           "title": "Параметр A в логическом условии",
           "path": "task-15/logic-parameter",
           "mode": "code"
+        },
+        {
+          "id": "15-01-practice",
+          "title": "Побитовая конъюнкция",
+          "path": "task-15/practice-01",
+          "mode": "code"
+        },
+        {
+          "id": "15-02",
+          "title": "Отрезки и логика",
+          "path": "task-15/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "15-03",
+          "title": "Делимость и параметр",
+          "path": "task-15/method-03",
+          "mode": "code"
+        },
+        {
+          "id": "15-04",
+          "title": "Неравенство с двумя переменными",
+          "path": "task-15/method-04",
+          "mode": "code"
         }
       ]
     },
@@ -213,6 +477,24 @@
           "id": "16-01",
           "title": "Рекуррентная функция F(n)",
           "path": "task-16/recurrence",
+          "mode": "code"
+        },
+        {
+          "id": "16-01-practice",
+          "title": "Рекуррентная функция",
+          "path": "task-16/factorial",
+          "mode": "code"
+        },
+        {
+          "id": "16-02",
+          "title": "Две рекуррентные функции",
+          "path": "task-16/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "16-03",
+          "title": "Вычисление функции и подбор аргумента",
+          "path": "task-16/method-03",
           "mode": "code"
         }
       ]
@@ -226,6 +508,18 @@
           "title": "Соседние нечётные числа",
           "path": "task-17/odd-pairs",
           "mode": "code"
+        },
+        {
+          "id": "17-01-practice",
+          "title": "Соседние пары и тройки",
+          "path": "task-17/practice-01",
+          "mode": "code"
+        },
+        {
+          "id": "17-02",
+          "title": "Отдельные элементы",
+          "path": "task-17/method-02",
+          "mode": "code"
         }
       ]
     },
@@ -238,6 +532,24 @@
           "title": "Робот: максимальная сумма",
           "path": "task-18/robot-dp",
           "mode": "code"
+        },
+        {
+          "id": "18-01-practice",
+          "title": "Максимум и минимум монет",
+          "path": "task-18/robot",
+          "mode": "code"
+        },
+        {
+          "id": "18-02",
+          "title": "Маршрут через обязательную клетку",
+          "path": "task-18/method-02",
+          "mode": "code"
+        },
+        {
+          "id": "18-alg-01",
+          "title": "Робот в электронной таблице: максимум и минимум",
+          "path": "task-18/robot-spreadsheet",
+          "mode": "algorithm"
         }
       ]
     },
@@ -249,6 +561,18 @@
           "id": "19-01",
           "title": "Победа за один ход",
           "path": "task-19/game-first",
+          "mode": "code"
+        },
+        {
+          "id": "19-01-practice",
+          "title": "Ваня выигрывает первым ходом",
+          "path": "task-19/winning-strategy",
+          "mode": "code"
+        },
+        {
+          "id": "19-02",
+          "title": "Неудачный ход Пети · две кучи",
+          "path": "task-19/method-02",
           "mode": "code"
         }
       ]
@@ -262,6 +586,18 @@
           "title": "Гарантированная победа следующим ходом",
           "path": "task-20/game-second",
           "mode": "code"
+        },
+        {
+          "id": "20-01-practice",
+          "title": "Петя выигрывает вторым ходом",
+          "path": "task-20/winning-strategy",
+          "mode": "code"
+        },
+        {
+          "id": "20-02",
+          "title": "Победа Пети вторым ходом · две кучи",
+          "path": "task-20/method-02",
+          "mode": "code"
         }
       ]
     },
@@ -273,6 +609,18 @@
           "id": "21-01",
           "title": "Гарантия выигрыша второго игрока",
           "path": "task-21/game-opponent",
+          "mode": "code"
+        },
+        {
+          "id": "21-01-practice",
+          "title": "Ваня выигрывает за два хода",
+          "path": "task-21/winning-strategy",
+          "mode": "code"
+        },
+        {
+          "id": "21-02",
+          "title": "Гарантия Вани за два хода · две кучи",
+          "path": "task-21/method-02",
           "mode": "code"
         }
       ]
@@ -292,6 +640,24 @@
           "title": "Зависимости и расписание процессов",
           "path": "task-22/processes",
           "mode": "algorithm"
+        },
+        {
+          "id": "22-01-practice",
+          "title": "Когда завершатся все процессы",
+          "path": "task-22/process-time",
+          "mode": "code"
+        },
+        {
+          "id": "22-02",
+          "title": "Одновременная работа процессов",
+          "path": "task-22/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "22-03",
+          "title": "Длиннейший непрерывный интервал",
+          "path": "task-22/method-03",
+          "mode": "code"
         }
       ]
     },
@@ -316,6 +682,18 @@
           "title": "Дополнительно: пути в графе (архив проекта ЕГЭ-2027)",
           "path": "task-23/graph-bonus",
           "mode": "code"
+        },
+        {
+          "id": "23-02",
+          "title": "Обязательная точка траектории",
+          "path": "task-23/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "23-03",
+          "title": "Кратчайший путь с весами",
+          "path": "task-23/method-03",
+          "mode": "code"
         }
       ]
     },
@@ -332,6 +710,18 @@
           "id": "24-08",
           "title": "Ровно K букв",
           "path": "task-24/exact-k-a"
+        },
+        {
+          "id": "24-03",
+          "title": "Подстрока с заданными концами",
+          "path": "task-24/method-03",
+          "mode": "code"
+        },
+        {
+          "id": "24-04",
+          "title": "Длина арифметического выражения",
+          "path": "task-24/method-04",
+          "mode": "code"
         }
       ]
     },
@@ -344,6 +734,24 @@
           "title": "Поиск чисел по делителям",
           "path": "task-25/divisors",
           "mode": "code"
+        },
+        {
+          "id": "25-01-practice",
+          "title": "Числа по маске",
+          "path": "task-25/number-mask",
+          "mode": "code"
+        },
+        {
+          "id": "25-02",
+          "title": "Нетривиальные делители",
+          "path": "task-25/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "25-03",
+          "title": "Простые множители и сумма цифр",
+          "path": "task-25/method-03",
+          "mode": "code"
         }
       ]
     },
@@ -355,6 +763,30 @@
           "id": "26-01",
           "title": "Максимум непересекающихся интервалов",
           "path": "task-26/intervals",
+          "mode": "code"
+        },
+        {
+          "id": "26-01-practice",
+          "title": "Архив и свободное место",
+          "path": "task-26/practice-01",
+          "mode": "code"
+        },
+        {
+          "id": "26-02",
+          "title": "Выбор мероприятий",
+          "path": "task-26/practice-02",
+          "mode": "code"
+        },
+        {
+          "id": "26-03",
+          "title": "Распределение по ячейкам",
+          "path": "task-26/method-03",
+          "mode": "code"
+        },
+        {
+          "id": "26-04",
+          "title": "Рейтинг дорогих товаров",
+          "path": "task-26/method-04",
           "mode": "code"
         }
       ]
@@ -373,6 +805,18 @@
           "id": "27-02",
           "title": "Группы частиц по энергии (практика)",
           "path": "task-27/energy-groups",
+          "mode": "code"
+        },
+        {
+          "id": "27-01-practice",
+          "title": "Кластеры и центры",
+          "path": "task-27/practice-01",
+          "mode": "code"
+        },
+        {
+          "id": "27-02-practice",
+          "title": "Выбросы и расстояние между центрами",
+          "path": "task-27/method-02",
           "mode": "code"
         }
       ]
